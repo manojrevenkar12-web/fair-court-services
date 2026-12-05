@@ -1,0 +1,64 @@
+# A simulated online basketball mode (3v3 park games) with an answer key. Every number is an assumption, not
+# 2K data. Skill is in logit units: a team ahead by 1.0 average skill wins with sigmoid(1.6) = 83%.
+
+players: 4000
+pre_days: 14              # history before day 0, run under today's design, so every design starts with data
+days: 56
+slots_per_day: 24
+team_size: 3
+skill_scale: 1.6          # P(team A wins) = sigmoid(skill_scale * (mean skill A - mean skill B) + abuse terms)
+
+kinds:
+  honest: {share: 0.94}
+  smurf: {share: 0.02, skill_bonus: 1.6}               # strong player on a fresh account
+  macro: {share: 0.02, win_logit: 0.9}                 # perfect-release script
+  lag: {share: 0.012, win_logit: 0.9}                  # lag switch
+  farm: {share: 0.008, games_per_day: 15, afk_logit: -0.8}   # AFK rep-farming account; hurts its own team
+
+honest:
+  bad_connection_share: 0.06     # honest players whose telemetry shows lag spikes
+  casual_share: 0.15             # honest players who idle more than most
+  active_prob: [0.3, 0.9]        # uniform per player
+  games_mean: 3.0
+  peak_hour: 20
+  new_per_day: 15
+  new_skill_mean: -0.3
+
+abuse_arrivals:                  # new abusive accounts per day (bought, made or returning), by kind
+  macro: 2.0
+  lag: 1.2
+  farm: 0.8
+
+telemetry:
+  perfect_release: {honest_mean: 0.10, per_skill: 0.03, sd: 0.05, macro_mean: 0.40}
+  lag_spikes: {honest: 0.3, bad_connection: 2.0, lag: 3.5}
+  idle_rate: {honest: 0.03, casual: 0.09, farm: 0.6}
+
+churn:
+  base: 0.003
+  per_frustration: 0.004
+  max: 0.3
+  decay: 0.8
+  lopsided_loss: 1.0          # lost a game where the other side's true win chance was above 75%
+  cheated_loss: 1.5           # lost to a team with a cheater
+  afk_teammate_loss: 1.0      # lost with an AFK farmer on the team
+
+reports:
+  cheated_report: 0.08        # chance a player who lost to a cheater reports them
+  salt_report: 0.02           # chance a player who lost a lopsided game reports an honest opponent
+  afk_report: 0.10
+
+review:
+  capacity_per_day: 10
+  confirm_abuser: 0.95        # reviewers confirm a real abuser 95% of the time
+  confirm_honest: 0.01        # and wrongly confirm 1% of honest players they review
+  ban_evasion: 0.4            # a banned abuser comes back on a new account with this chance, after 3 days
+  ban_evasion_delay: 3
+
+shocks:
+  dev:
+    - {kind: patch_release, day: 28, shift: 0.12, note: "shooting patch: everyone's perfect-release rate rises by 12 points"}
+  heldout:
+    - {kind: patch_lag, day: 20, factor: 3.0, note: "netcode patch: honest players' lag spikes triple"}
+    - {kind: cheat_wave, day: 35, factor: 3.0, note: "a new macro script spreads: three times as many macro accounts arrive"}
+    - {kind: season_launch, day: 42, factor: 4.0, note: "season launch: four times as many new players for a week"}

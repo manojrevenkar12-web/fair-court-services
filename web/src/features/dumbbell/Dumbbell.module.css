@@ -1,0 +1,15 @@
+.fig { margin: 0; background: var(--card); border: 1px solid var(--rule); border-radius: var(--radius); padding: var(--s5); display: grid; gap: var(--s4); }
+.key { display: flex; gap: var(--s5); font-size: var(--step--1); color: var(--ink-soft); }
+.key span { display: flex; align-items: center; gap: var(--s2); }
+.key i { position: static; transform: none; }
+.rows { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s4); }
+.row { display: grid; grid-template-columns: 1fr; gap: var(--s2); }
+.label { font-size: var(--step--1); color: var(--ink-soft); }
+.track { position: relative; height: 18px; background: linear-gradient(var(--rule), var(--rule)) center / 100% 2px no-repeat; }
+.bar { position: absolute; top: 7px; height: 4px; background: var(--platform-tint); border-radius: 2px; }
+.dotToday, .dotPlatform { position: absolute; top: 50%; width: 14px; height: 14px; margin-left: -7px; border-radius: 50%; transform: translateY(-50%); display: inline-block; }
+.dotToday { background: var(--today); }
+.dotPlatform { background: var(--platform); box-shadow: 0 0 0 3px var(--card); }
+.key .dotToday, .key .dotPlatform { margin-left: 0; box-shadow: none; }
+.vals { font-size: var(--step--1); color: var(--ink-soft); }
+.vals b { color: var(--platform); }

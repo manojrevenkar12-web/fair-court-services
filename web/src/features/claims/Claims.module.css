@@ -1,0 +1,10 @@
+.wrap { display: grid; gap: var(--s3); }
+.sum { color: var(--ink-soft); }
+.list { list-style: none; margin: 0; padding: 0; background: var(--card); border: 1px solid var(--rule); border-radius: var(--radius-m); }
+.list li { display: grid; grid-template-columns: 28px 1fr auto; gap: var(--s3); padding: var(--s3) var(--s4); border-bottom: 1px solid var(--rule); align-items: baseline; }
+.list li:last-child { border-bottom: 0; }
+.pass .mark { color: var(--good); font-weight: 700; }
+.fail { background: color-mix(in oklab, var(--platform) 8%, var(--card)); }
+.fail .mark { color: var(--bad); font-weight: 700; }
+.val { font-weight: 600; white-space: nowrap; }
+.vs { color: var(--ink-faint); font-weight: 400; }

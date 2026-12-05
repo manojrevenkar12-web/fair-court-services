@@ -1,0 +1,76 @@
+# Claims written on the development seeds before the held-out run. Paired comparisons are the platform against
+# another design on the same seeds; lo and hi are the 95% interval over seeds. Exposure comparisons are relative
+# reductions (0.30 = 30% fewer honest games against a cheater).
+checks:
+  - id: fairer_games
+    owner: matchmaking
+    claim: The platform raises the share of fair games (favourite's true chance at most 65%) by at least 10 points over today.
+    metric: paired.fair_vs_today.lo
+    op: gt
+    value: 0.10
+  - id: matchmaking_alone_matters
+    owner: matchmaking
+    claim: With the same integrity model, skill matchmaking adds at least 10 points of fair games over rep matchmaking.
+    metric: paired.fair_vs_rep_matchmaking.lo
+    op: gt
+    value: 0.10
+  - id: smurfs_contained
+    owner: matchmaking
+    claim: Fewer than 35% of games with a smurf in them are lopsided (today's setup is above 50%).
+    metric: designs.platform.smurf_lopsided.mean
+    op: lt
+    value: 0.35
+  - id: players_stay
+    owner: product
+    claim: The platform keeps at least 3 more points of honest players to the end of the season than today.
+    metric: paired.retention_vs_today.lo
+    op: gt
+    value: 0.03
+  - id: more_games
+    owner: product
+    claim: Honest players play at least 5% more games than under today's setup.
+    metric: paired.games_vs_today.lo
+    op: gt
+    value: 0.05
+  - id: fewer_cheated_games
+    owner: integrity
+    claim: Honest players meet a cheater at least 10% less often than under today's report-driven reviews (mean over seasons).
+    metric: paired.cheat_exposure_vs_today.mean
+    op: gt
+    value: 0.10
+  - id: retraining_pays
+    owner: mlops
+    claim: Retraining on drift and on schedule cuts cheated games against a frozen model (interval above zero).
+    metric: paired.cheat_exposure_vs_frozen.lo
+    op: gt
+    value: 0.0
+  - id: shadow_pool_pays
+    owner: integrity
+    claim: Holding suspects in a shadow pool until review cuts cheated games against review-only (interval above zero).
+    metric: paired.cheat_exposure_vs_no_shadow.lo
+    op: gt
+    value: 0.0
+  - id: point_in_time_pays
+    owner: mlops
+    claim: Point-in-time training features cut cheated games against leaky features (interval above zero).
+    metric: paired.cheat_exposure_vs_leaky.lo
+    op: gt
+    value: 0.0
+  - id: leaky_looks_better_offline
+    owner: mlops
+    claim: Leaky features report a higher AUC offline than the model achieves online.
+    metric: paired.leaky_offline_minus_online.mean
+    op: gt
+    value: 0.0
+  - id: few_false_bans
+    owner: integrity
+    claim: Under 10 honest players per 10,000 are wrongly banned.
+    metric: designs.platform.false_bans_per_10k.mean
+    op: lt
+    value: 10.0
+  - id: model_survives_the_patch
+    owner: mlops
+    claim: After the patch, the serving model still ranks abusers above honest players with AUC of at least 0.90.
+    metric: designs.platform.online_auc_after_shock.mean
+    op: ge
+    value: 0.90

@@ -1,0 +1,3087 @@
+{
+ "primary": "dev",
+ "dev": {
+  "split": "dev",
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "designs": {
+   "today": {
+    "fair_share": {
+     "mean": 0.3948414442784942,
+     "lo": 0.3805756700846928,
+     "hi": 0.40910721847229564,
+     "n": 3
+    },
+    "lopsided_share": {
+     "mean": 0.3628818505699522,
+     "lo": 0.33885528456082203,
+     "hi": 0.38690841657908237,
+     "n": 3
+    },
+    "smurf_lopsided": {
+     "mean": 0.5650520059358987,
+     "lo": 0.5300940814199504,
+     "hi": 0.6000099304518469,
+     "n": 3
+    },
+    "cheat_exposure": {
+     "mean": 0.11399868493914171,
+     "lo": 0.0926425994677787,
+     "hi": 0.13535477041050473,
+     "n": 3
+    },
+    "afk_exposure": {
+     "mean": 0.023518680182897257,
+     "lo": 0.015368471367425503,
+     "hi": 0.03166888899836901,
+     "n": 3
+    },
+    "retention": {
+     "mean": 0.4885732888439027,
+     "lo": 0.4756846247659233,
+     "hi": 0.5014619529218821,
+     "n": 3
+    },
+    "honest_games": {
+     "mean": 333473.6666666667,
+     "lo": 327554.4729739827,
+     "hi": 339392.8603593507,
+     "n": 3
+    },
+    "abusers_banned": {
+     "mean": 0.8597672190601097,
+     "lo": 0.8379881677331958,
+     "hi": 0.8815462703870235,
+     "n": 3
+    },
+    "days_to_ban": {
+     "mean": 7.0,
+     "lo": 4.51586228824967,
+     "hi": 9.48413771175033,
+     "n": 3
+    },
+    "false_bans_per_10k": {
+     "mean": 5.473036577671549,
+     "lo": -2.3110860796939177,
+     "hi": 13.257159235037015,
+     "n": 3
+    },
+    "honest_shadow_days_per_1k": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 3
+    },
+    "review_precision": {
+     "mean": 0.7531774300216704,
+     "lo": 0.7260072209607762,
+     "hi": 0.7803476390825645,
+     "n": 3
+    },
+    "review_backlog": {
+     "mean": 9.398809523809524,
+     "lo": 3.221452893260749,
+     "hi": 15.576166154358297,
+     "n": 3
+    },
+    "online_auc": {
+     "mean": null,
+     "lo": null,
+     "hi": null,
+     "n": 0
+    },
+    "online_auc_before_shock": {
+     "mean": null,
+     "lo": null,
+     "hi": null,
+     "n": 0
+    },
+    "online_auc_after_shock": {
+     "mean": null,
+     "lo": null,
+     "hi": null,
+     "n": 0
+    },
+    "offline_auc": {
+     "mean": null,
+     "lo": null,
+     "hi": null,
+     "n": 0
+    },
+    "promotions": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 3
+    },
+    "rejections": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 3
+    },
+    "drift_retrains": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 3
+    }
+   },
+   "ratings_rules": {
+    "fair_share": {
+     "mean": 0.6102266284976331,
+     "lo": 0.5865626827966521,
+     "hi": 0.633890574198614,
+     "n": 3
+    },
+    "lopsided_share": {
+     "mean": 0.15106470136238426,
+     "lo": 0.12860888881397148,
+     "hi": 0.17352051391079704,
+     "n": 3
+    },
+    "smurf_lopsided": {
+     "mean": 0.206452593779231,
+     "lo": 0.1705047836590274,
+     "hi": 0.2424004038994346,
+     "n": 3
+    },
+    "cheat_exposure": {
+     "mean": 0.07986265632450838,
+     "lo": 0.05397575248922559,
+     "hi": 0.10574956015979117,
+     "n": 3
+    },
+    "afk_exposure": {
+     "mean": 0.051303664774996184,
+     "lo": 0.033047865521948695,
+     "hi": 0.06955946402804367,
+     "n": 3
+    },
+    "retention": {
+     "mean": 0.5920026473866118,
+     "lo": 0.5189333483693334,
+     "hi": 0.6650719464038902,
+     "n": 3
+    },
+    "honest_games": {
+     "mean": 372356.3333333333,
+     "lo": 346950.38894871983,
+     "hi": 397762.2777179468,
+     "n": 3
+    },
+    "abusers_banned": {
+     "mean": 0.8741580179080178,
+     "lo": 0.837688585965215,
+     "hi": 0.9106274498508207,
+     "n": 3
+    },
+    "days_to_ban": {
+     "mean": 0.6666666666666666,
+     "lo": -0.7675509099164876,
+     "hi": 2.100884243249821,
+     "n": 3
+    },
+    "false_bans_per_10k": {
+     "mean": 7.522921567559462,
+     "lo": -0.23985872380212658,
+     "hi": 15.285701858921051,
+     "n": 3
+    },
+    "honest_shadow_days_per_1k": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 3
+    },
+    "review_precision": {
+     "mean": 0.726756406287937,
+     "lo": 0.6927414583646242,
+     "hi": 0.7607713542112499,
+     "n": 3
+    },
+    "review_backlog": {
+     "mean": 384.81547619047615,
+     "lo": 366.0716501918275,
+     "hi": 403.5593021891248,
+     "n": 3
+    },
+    "online_auc": {
+     "mean": null,
+     "lo": null,
+     "hi": null,
+     "n": 0
+    },
+    "online_auc_before_shock": {
+     "mean": null,
+     "lo": null,
+     "hi": null,
+     "n": 0
+    },
+    "online_auc_after_shock": {
+     "mean": null,
+     "lo": null,
+     "hi": null,
+     "n": 0
+    },
+    "offline_auc": {
+     "mean": null,
+     "lo": null,
+     "hi": null,
+     "n": 0
+    },
+    "promotions": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 3
+    },
+    "rejections": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 3
+    },
+    "drift_retrains": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 3
+    }
+   },
+   "platform": {
+    "fair_share": {
+     "mean": 0.6195412501220828,
+     "lo": 0.5880964106962985,
+     "hi": 0.6509860895478672,
+     "n": 3
+    },
+    "lopsided_share": {
+     "mean": 0.1463376744567424,
+     "lo": 0.1218151294851414,
+     "hi": 0.1708602194283434,
+     "n": 3
+    },
+    "smurf_lopsided": {
+     "mean": 0.20784268663897867,
+     "lo": 0.1791687757788668,
+     "hi": 0.23651659749909054,
+     "n": 3
+    },
+    "cheat_exposure": {
+     "mean": 0.08386272006679114,
+     "lo": 0.03110231868414405,
+     "hi": 0.13662312144943822,
+     "n": 3
+    },
+    "afk_exposure": {
+     "mean": 0.020269750843160277,
+     "lo": 0.002093886271546521,
+     "hi": 0.03844561541477404,
+     "n": 3
+    },
+    "retention": {
+     "mean": 0.5900362045871579,
+     "lo": 0.5309526074799954,
+     "hi": 0.6491198016943204,
+     "n": 3
+    },
+    "honest_games": {
+     "mean": 372957.3333333333,
+     "lo": 355824.24862181116,
+     "hi": 390090.41804485547,
+     "n": 3
+    },
+    "abusers_banned": {
+     "mean": 0.8978094179133397,
+     "lo": 0.7902635016436897,
+     "hi": 1.0053553341829895,
+     "n": 3
+    },
+    "days_to_ban": {
+     "mean": 5.333333333333333,
+     "lo": 2.4648981801670247,
+     "hi": 8.201768486499642,
+     "n": 3
+    },
+    "false_bans_per_10k": {
+     "mean": 3.423580571733172,
+     "lo": -4.3681774548091274,
+     "hi": 11.215338598275473,
+     "n": 3
+    },
+    "honest_shadow_days_per_1k": {
+     "mean": 179.0474916549036,
+     "lo": 103.40483576167941,
+     "hi": 254.6901475481278,
+     "n": 3
+    },
+    "review_precision": {
+     "mean": 0.7288405183896698,
+     "lo": 0.6785334662535326,
+     "hi": 0.779147570525807,
+     "n": 3
+    },
+    "review_backlog": {
+     "mean": 250.54761904761904,
+     "lo": 237.50843617212917,
+     "hi": 263.5868019231089,
+     "n": 3
+    },
+    "online_auc": {
+     "mean": 0.974442601978747,
+     "lo": 0.9700097054229424,
+     "hi": 0.9788754985345516,
+     "n": 3
+    },
+    "online_auc_before_shock": {
+     "mean": 0.9861925837869495,
+     "lo": 0.9830836690907045,
+     "hi": 0.9893014984831945,
+     "n": 3
+    },
+    "online_auc_after_shock": {
+     "mean": 0.9626926201705442,
+     "lo": 0.9564357205527617,
+     "hi": 0.9689495197883268,
+     "n": 3
+    },
+    "offline_auc": {
+     "mean": 0.9433658185670776,
+     "lo": 0.9176679057235254,
+     "hi": 0.9690637314106297,
+     "n": 3
+    },
+    "promotions": {
+     "mean": 8.333333333333334,
+     "lo": 6.89911575675018,
+     "hi": 9.767550909916487,
+     "n": 3
+    },
+    "rejections": {
+     "mean": 0.6666666666666666,
+     "lo": -0.7675509099164876,
+     "hi": 2.100884243249821,
+     "n": 3
+    },
+    "drift_retrains": {
+     "mean": 2.0,
+     "lo": 2.0,
+     "hi": 2.0,
+     "n": 3
+    }
+   },
+   "platform_frozen": {
+    "fair_share": {
+     "mean": 0.5927531863821308,
+     "lo": 0.5667243610855203,
+     "hi": 0.6187820116787414,
+     "n": 3
+    },
+    "lopsided_share": {
+     "mean": 0.16679496607802824,
+     "lo": 0.1446634164554898,
+     "hi": 0.18892651570056668,
+     "n": 3
+    },
+    "smurf_lopsided": {
+     "mean": 0.23758159316078223,
+     "lo": 0.23080212959743482,
+     "hi": 0.24436105672412964,
+     "n": 3
+    },
+    "cheat_exposure": {
+     "mean": 0.11744421151467671,
+     "lo": 0.07507344473953945,
+     "hi": 0.15981497828981397,
+     "n": 3
+    },
+    "afk_exposure": {
+     "mean": 0.03222679503739264,
+     "lo": -0.007178332494185154,
+     "hi": 0.07163192256897044,
+     "n": 3
+    },
+    "retention": {
+     "mean": 0.540586104057818,
+     "lo": 0.5160796539233308,
+     "hi": 0.5650925541923053,
+     "n": 3
+    },
+    "honest_games": {
+     "mean": 366698.3333333333,
+     "lo": 357338.4102107645,
+     "hi": 376058.2564559021,
+     "n": 3
+    },
+    "abusers_banned": {
+     "mean": 0.7039825454889496,
+     "lo": 0.6414906778078792,
+     "hi": 0.76647441317002,
+     "n": 3
+    },
+    "days_to_ban": {
+     "mean": 5.666666666666667,
+     "lo": 1.8720836330699075,
+     "hi": 9.461249700263426,
+     "n": 3
+    },
+    "false_bans_per_10k": {
+     "mean": 10.94877119420345,
+     "lo": 8.046653580306408,
+     "hi": 13.850888808100493,
+     "n": 3
+    },
+    "honest_shadow_days_per_1k": {
+     "mean": 307.0449712016741,
+     "lo": 200.73035784259295,
+     "hi": 413.35958456075525,
+     "n": 3
+    },
+    "review_precision": {
+     "mean": 0.5520935252837826,
+     "lo": 0.4402151563520918,
+     "hi": 0.6639718942154735,
+     "n": 3
+    },
+    "review_backlog": {
+     "mean": 910.2916666666666,
+     "lo": -206.55836246605816,
+     "hi": 2027.1416957993915,
+     "n": 3
+    },
+    "online_auc": {
+     "mean": 0.8820500471609911,
+     "lo": 0.7496812659288794,
+     "hi": 1.0144188283931028,
+     "n": 3
+    },
+    "online_auc_before_shock": {
+     "mean": 0.9743817091314195,
+     "lo": 0.9523569182738368,
+     "hi": 0.9964064999890022,
+     "n": 3
+    },
+    "online_auc_after_shock": {
+     "mean": 0.7897183851905627,
+     "lo": 0.5098994138898579,
+     "hi": 1.0695373564912676,
+     "n": 3
+    },
+    "offline_auc": {
+     "mean": 0.9529572464886558,
+     "lo": 0.8641755194609412,
+     "hi": 1.0417389735163702,
+     "n": 3
+    },
+    "promotions": {
+     "mean": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 3
+    },
+    "rejections": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 3
+    },
+    "drift_retrains": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 3
+    }
+   },
+   "platform_no_shadow_pool": {
+    "fair_share": {
+     "mean": 0.6001049500698609,
+     "lo": 0.5656130828445518,
+     "hi": 0.6345968172951699,
+     "n": 3
+    },
+    "lopsided_share": {
+     "mean": 0.1622018498456588,
+     "lo": 0.1399110392525494,
+     "hi": 0.1844926604387682,
+     "n": 3
+    },
+    "smurf_lopsided": {
+     "mean": 0.23188869440016793,
+     "lo": 0.18701345699543287,
+     "hi": 0.276763931804903,
+     "n": 3
+    },
+    "cheat_exposure": {
+     "mean": 0.12973302777014825,
+     "lo": 0.08990463172472651,
+     "hi": 0.16956142381557,
+     "n": 3
+    },
+    "afk_exposure": {
+     "mean": 0.028986409437873176,
+     "lo": 0.004345638500535147,
+     "hi": 0.053627180375211206,
+     "n": 3
+    },
+    "retention": {
+     "mean": 0.5299275711994161,
+     "lo": 0.4660258937532006,
+     "hi": 0.5938292486456317,
+     "n": 3
+    },
+    "honest_games": {
+     "mean": 360128.3333333333,
+     "lo": 333287.76480013743,
+     "hi": 386968.9018665292,
+     "n": 3
+    },
+    "abusers_banned": {
+     "mean": 0.8696075338962124,
+     "lo": 0.8419549789075823,
+     "hi": 0.8972600888848424,
+     "n": 3
+    },
+    "days_to_ban": {
+     "mean": 6.666666666666667,
+     "lo": 5.232449090083513,
+     "hi": 8.100884243249821,
+     "n": 3
+    },
+    "false_bans_per_10k": {
+     "mean": 2.734487399163688,
+     "lo": -0.19604176764572045,
+     "hi": 5.665016565973096,
+     "n": 3
+    },
+    "honest_shadow_days_per_1k": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 3
+    },
+    "review_precision": {
+     "mean": 0.7147572590321132,
+     "lo": 0.6210085954403565,
+     "hi": 0.8085059226238699,
+     "n": 3
+    },
+    "review_backlog": {
+     "mean": 217.47023809523807,
+     "lo": 134.0072451549603,
+     "hi": 300.93323103551586,
+     "n": 3
+    },
+    "online_auc": {
+     "mean": 0.978720692309288,
+     "lo": 0.966076442698001,
+     "hi": 0.9913649419205751,
+     "n": 3
+    },
+    "online_auc_before_shock": {
+     "mean": 0.9851067141841788,
+     "lo": 0.9718573379598108,
+     "hi": 0.9983560904085469,
+     "n": 3
+    },
+    "online_auc_after_shock": {
+     "mean": 0.9723346704343974,
+     "lo": 0.9509530052168447,
+     "hi": 0.9937163356519501,
+     "n": 3
+    },
+    "offline_auc": {
+     "mean": 0.9348298556716318,
+     "lo": 0.8899136758329106,
+     "hi": 0.979746035510353,
+     "n": 3
+    },
+    "promotions": {
+     "mean": 7.666666666666667,
+     "lo": 3.8720836330699075,
+     "hi": 11.461249700263426,
+     "n": 3
+    },
+    "rejections": {
+     "mean": 1.6666666666666667,
+     "lo": -2.1279163669300925,
+     "hi": 5.461249700263426,
+     "n": 3
+    },
+    "drift_retrains": {
+     "mean": 1.6666666666666667,
+     "lo": -2.1279163669300933,
+     "hi": 5.461249700263426,
+     "n": 3
+    }
+   },
+   "platform_leaky_features": {
+    "fair_share": {
+     "mean": 0.58524245024882,
+     "lo": 0.5515785849735106,
+     "hi": 0.6189063155241294,
+     "n": 3
+    },
+    "lopsided_share": {
+     "mean": 0.17441122493085573,
+     "lo": 0.14490353783491827,
+     "hi": 0.2039189120267932,
+     "n": 3
+    },
+    "smurf_lopsided": {
+     "mean": 0.25523107820452906,
+     "lo": 0.14675680380457357,
+     "hi": 0.36370535260448456,
+     "n": 3
+    },
+    "cheat_exposure": {
+     "mean": 0.14150560104593235,
+     "lo": 0.09987474240134073,
+     "hi": 0.18313645969052397,
+     "n": 3
+    },
+    "afk_exposure": {
+     "mean": 0.024036299202439385,
+     "lo": -0.0049425996198220155,
+     "hi": 0.05301519802470078,
+     "n": 3
+    },
+    "retention": {
+     "mean": 0.5216336218851476,
+     "lo": 0.4559447404504978,
+     "hi": 0.5873225033197974,
+     "n": 3
+    },
+    "honest_games": {
+     "mean": 356192.0,
+     "lo": 332617.91175975255,
+     "hi": 379766.08824024745,
+     "n": 3
+    },
+    "abusers_banned": {
+     "mean": 0.7835817267872822,
+     "lo": 0.7489622416266393,
+     "hi": 0.8182012119479252,
+     "n": 3
+    },
+    "days_to_ban": {
+     "mean": 1.0,
+     "lo": -1.4841377117503303,
+     "hi": 3.4841377117503303,
+     "n": 3
+    },
+    "false_bans_per_10k": {
+     "mean": 5.468839833079131,
+     "lo": -2.3160204200629,
+     "hi": 13.253700086221162,
+     "n": 3
+    },
+    "honest_shadow_days_per_1k": {
+     "mean": 228.75525199705575,
+     "lo": 134.40384835439443,
+     "hi": 323.1066556397171,
+     "n": 3
+    },
+    "review_precision": {
+     "mean": 0.5951270786554567,
+     "lo": 0.5061640058975633,
+     "hi": 0.6840901514133501,
+     "n": 3
+    },
+    "review_backlog": {
+     "mean": 178.42261904761904,
+     "lo": 87.054358102761,
+     "hi": 269.7908799924771,
+     "n": 3
+    },
+    "online_auc": {
+     "mean": 0.9475708881427827,
+     "lo": 0.9353988058721296,
+     "hi": 0.9597429704134357,
+     "n": 3
+    },
+    "online_auc_before_shock": {
+     "mean": 0.9475220149823317,
+     "lo": 0.8921895792458214,
+     "hi": 1.002854450718842,
+     "n": 3
+    },
+    "online_auc_after_shock": {
+     "mean": 0.9476197613032337,
+     "lo": 0.8740503900003217,
+     "hi": 1.0211891326061457,
+     "n": 3
+    },
+    "offline_auc": {
+     "mean": 0.9782211035486191,
+     "lo": 0.9640040977258726,
+     "hi": 0.9924381093713657,
+     "n": 3
+    },
+    "promotions": {
+     "mean": 7.333333333333333,
+     "lo": 3.5387502997365736,
+     "hi": 11.127916366930092,
+     "n": 3
+    },
+    "rejections": {
+     "mean": 2.3333333333333335,
+     "lo": -2.83781167920893,
+     "hi": 7.504478345875597,
+     "n": 3
+    },
+    "drift_retrains": {
+     "mean": 1.6666666666666667,
+     "lo": 0.23244909008351278,
+     "hi": 3.100884243249821,
+     "n": 3
+    }
+   },
+   "platform_rep_matchmaking": {
+    "fair_share": {
+     "mean": 0.3988009672643947,
+     "lo": 0.3902208730280703,
+     "hi": 0.40738106150071907,
+     "n": 3
+    },
+    "lopsided_share": {
+     "mean": 0.360406269593893,
+     "lo": 0.3429346172838635,
+     "hi": 0.3778779219039225,
+     "n": 3
+    },
+    "smurf_lopsided": {
+     "mean": 0.5563884751465289,
+     "lo": 0.5425087386642384,
+     "hi": 0.5702682116288194,
+     "n": 3
+    },
+    "cheat_exposure": {
+     "mean": 0.10946747089597691,
+     "lo": 0.08454222624238154,
+     "hi": 0.1343927155495723,
+     "n": 3
+    },
+    "afk_exposure": {
+     "mean": 0.024702160238877908,
+     "lo": 0.003075821785356009,
+     "hi": 0.04632849869239981,
+     "n": 3
+    },
+    "retention": {
+     "mean": 0.48039058264603646,
+     "lo": 0.46543516601106,
+     "hi": 0.4953459992810129,
+     "n": 3
+    },
+    "honest_games": {
+     "mean": 337710.0,
+     "lo": 318353.09205486113,
+     "hi": 357066.90794513887,
+     "n": 3
+    },
+    "abusers_banned": {
+     "mean": 0.8544748423127313,
+     "lo": 0.7350412534264039,
+     "hi": 0.9739084311990587,
+     "n": 3
+    },
+    "days_to_ban": {
+     "mean": 5.333333333333333,
+     "lo": 2.4648981801670247,
+     "hi": 8.201768486499642,
+     "n": 3
+    },
+    "false_bans_per_10k": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 3
+    },
+    "honest_shadow_days_per_1k": {
+     "mean": 151.62265915617718,
+     "lo": 68.69855719799165,
+     "hi": 234.5467611143627,
+     "n": 3
+    },
+    "review_precision": {
+     "mean": 0.6853905524269024,
+     "lo": 0.5463987708718361,
+     "hi": 0.8243823339819687,
+     "n": 3
+    },
+    "review_backlog": {
+     "mean": 235.4642857142857,
+     "lo": 221.17037189678203,
+     "hi": 249.75819953178936,
+     "n": 3
+    },
+    "online_auc": {
+     "mean": 0.9738457364246283,
+     "lo": 0.9714148380118611,
+     "hi": 0.9762766348373956,
+     "n": 3
+    },
+    "online_auc_before_shock": {
+     "mean": 0.9820796186203363,
+     "lo": 0.9655458828513601,
+     "hi": 0.9986133543893125,
+     "n": 3
+    },
+    "online_auc_after_shock": {
+     "mean": 0.9656118542289202,
+     "lo": 0.9530784165536288,
+     "hi": 0.9781452919042115,
+     "n": 3
+    },
+    "offline_auc": {
+     "mean": 0.9241679177868892,
+     "lo": 0.8976601795692634,
+     "hi": 0.9506756560045151,
+     "n": 3
+    },
+    "promotions": {
+     "mean": 7.333333333333333,
+     "lo": 4.464898180167024,
+     "hi": 10.201768486499642,
+     "n": 3
+    },
+    "rejections": {
+     "mean": 2.3333333333333335,
+     "lo": -1.461249700263426,
+     "hi": 6.1279163669300925,
+     "n": 3
+    },
+    "drift_retrains": {
+     "mean": 1.6666666666666667,
+     "lo": 0.23244909008351278,
+     "hi": 3.100884243249821,
+     "n": 3
+    }
+   }
+  },
+  "paired": {
+   "fair_vs_today": {
+    "mean": 0.22469980584358865,
+    "lo": 0.20068568922834074,
+    "hi": 0.24871392245883656,
+    "n": 3
+   },
+   "retention_vs_today": {
+    "mean": 0.1014629157432551,
+    "lo": 0.04794288960468956,
+    "hi": 0.15498294188182063,
+    "n": 3
+   },
+   "games_vs_today": {
+    "mean": 0.11835431856274663,
+    "lo": 0.0827003607869444,
+    "hi": 0.15400827633854886,
+    "n": 3
+   },
+   "cheat_exposure_vs_today": {
+    "mean": 0.271021844290302,
+    "lo": -0.06254621219763351,
+    "hi": 0.6045899007782376,
+    "n": 3
+   },
+   "cheat_exposure_vs_rules": {
+    "mean": -0.03948057895030242,
+    "lo": -0.4115611742251838,
+    "hi": 0.3326000163245789,
+    "n": 3
+   },
+   "false_bans_vs_rules": {
+    "mean": -4.09934099582629,
+    "lo": -17.566412972891342,
+    "hi": 9.367730981238765,
+    "n": 3
+   },
+   "auc_after_shock_vs_frozen": {
+    "mean": 0.17297423497998163,
+    "lo": -0.10484266190841943,
+    "hi": 0.4507911318683827,
+    "n": 3
+   },
+   "cheat_exposure_vs_frozen": {
+    "mean": 0.2929145616373892,
+    "lo": 0.05889121958867852,
+    "hi": 0.5269379036860999,
+    "n": 3
+   },
+   "cheat_exposure_vs_no_shadow": {
+    "mean": 0.36080110336436483,
+    "lo": 0.14258968432720842,
+    "hi": 0.5790125224015212,
+    "n": 3
+   },
+   "cheat_exposure_vs_leaky": {
+    "mean": 0.41205883798722526,
+    "lo": 0.1623789240994236,
+    "hi": 0.661738751875027,
+    "n": 3
+   },
+   "fair_vs_rep_matchmaking": {
+    "mean": 0.2207402828576882,
+    "lo": 0.19625878644300043,
+    "hi": 0.24522177927237598,
+    "n": 3
+   },
+   "leaky_offline_minus_online": {
+    "mean": 0.030650215405836456,
+    "lo": 0.01800222192194094,
+    "hi": 0.04329820888973197,
+    "n": 3
+   },
+   "platform_offline_minus_online": {
+    "mean": -0.03107678341166938,
+    "lo": -0.058829075911508474,
+    "hi": -0.0033244909118302843,
+    "n": 3
+   }
+  },
+  "timeline": {
+   "platform": [
+    {
+     "day": 0,
+     "online_auc": 0.9649668151861134,
+     "psi": 0.0,
+     "shadowed_honest": 23,
+     "shadowed_abusers": 44
+    },
+    {
+     "day": 1,
+     "online_auc": 0.9738454311113253,
+     "psi": 0.011355333592446065,
+     "shadowed_honest": 23,
+     "shadowed_abusers": 43
+    },
+    {
+     "day": 2,
+     "online_auc": 0.9633467375173537,
+     "psi": 0.020970349767551938,
+     "shadowed_honest": 21,
+     "shadowed_abusers": 44
+    },
+    {
+     "day": 3,
+     "online_auc": 0.9697780003096095,
+     "psi": 0.03873326155343622,
+     "shadowed_honest": 21,
+     "shadowed_abusers": 44
+    },
+    {
+     "day": 4,
+     "online_auc": 0.9730503725464532,
+     "psi": 0.055121601098321246,
+     "shadowed_honest": 23,
+     "shadowed_abusers": 41
+    },
+    {
+     "day": 5,
+     "online_auc": 0.9705519885399965,
+     "psi": 0.07421738954982295,
+     "shadowed_honest": 22,
+     "shadowed_abusers": 42
+    },
+    {
+     "day": 6,
+     "online_auc": 0.9671191388432767,
+     "psi": 0.11128980940731598,
+     "shadowed_honest": 18,
+     "shadowed_abusers": 45
+    },
+    {
+     "day": 7,
+     "online_auc": 0.9732048204820483,
+     "psi": 0.07831536500275743,
+     "shadowed_honest": 16,
+     "shadowed_abusers": 47
+    },
+    {
+     "day": 8,
+     "online_auc": 0.969712912218061,
+     "psi": 0.06099968245738323,
+     "shadowed_honest": 13,
+     "shadowed_abusers": 49
+    },
+    {
+     "day": 9,
+     "online_auc": 0.9706732510964772,
+     "psi": 0.04824468874908555,
+     "shadowed_honest": 19,
+     "shadowed_abusers": 43
+    },
+    {
+     "day": 10,
+     "online_auc": 0.9935649836227675,
+     "psi": 0.041096338273891204,
+     "shadowed_honest": 5,
+     "shadowed_abusers": 56
+    },
+    {
+     "day": 11,
+     "online_auc": 0.9907317178804219,
+     "psi": 0.008451297366697969,
+     "shadowed_honest": 8,
+     "shadowed_abusers": 53
+    },
+    {
+     "day": 12,
+     "online_auc": 0.9956670368193001,
+     "psi": 0.008615121709302493,
+     "shadowed_honest": 7,
+     "shadowed_abusers": 53
+    },
+    {
+     "day": 13,
+     "online_auc": 0.9958657903839502,
+     "psi": 0.012126819882402166,
+     "shadowed_honest": 5,
+     "shadowed_abusers": 55
+    },
+    {
+     "day": 14,
+     "online_auc": 0.9966017050994264,
+     "psi": 0.010774811503913965,
+     "shadowed_honest": 5,
+     "shadowed_abusers": 55
+    },
+    {
+     "day": 15,
+     "online_auc": 0.9962271253185082,
+     "psi": 0.01179101300798943,
+     "shadowed_honest": 6,
+     "shadowed_abusers": 53
+    },
+    {
+     "day": 16,
+     "online_auc": 0.9959771761447738,
+     "psi": 0.015973984267912474,
+     "shadowed_honest": 7,
+     "shadowed_abusers": 52
+    },
+    {
+     "day": 17,
+     "online_auc": 0.9960553900474457,
+     "psi": 0.016666448762018324,
+     "shadowed_honest": 6,
+     "shadowed_abusers": 53
+    },
+    {
+     "day": 18,
+     "online_auc": 0.9953976744540454,
+     "psi": 0.00559823226231358,
+     "shadowed_honest": 8,
+     "shadowed_abusers": 51
+    },
+    {
+     "day": 19,
+     "online_auc": 0.9893796491626383,
+     "psi": 0.005456553949605587,
+     "shadowed_honest": 6,
+     "shadowed_abusers": 53
+    },
+    {
+     "day": 20,
+     "online_auc": 0.9827527121763993,
+     "psi": 0.0072796071972800105,
+     "shadowed_honest": 12,
+     "shadowed_abusers": 46
+    },
+    {
+     "day": 21,
+     "online_auc": 0.9952261102541202,
+     "psi": 0.00901920733114538,
+     "shadowed_honest": 7,
+     "shadowed_abusers": 51
+    },
+    {
+     "day": 22,
+     "online_auc": 0.9960998701072619,
+     "psi": 0.008962920713860172,
+     "shadowed_honest": 7,
+     "shadowed_abusers": 51
+    },
+    {
+     "day": 23,
+     "online_auc": 0.9959920472642523,
+     "psi": 0.012727076256265417,
+     "shadowed_honest": 6,
+     "shadowed_abusers": 52
+    },
+    {
+     "day": 24,
+     "online_auc": 0.9993606307559796,
+     "psi": 0.01166993623034208,
+     "shadowed_honest": 2,
+     "shadowed_abusers": 56
+    },
+    {
+     "day": 25,
+     "online_auc": 0.9980119021670927,
+     "psi": 0.00776659456481461,
+     "shadowed_honest": 3,
+     "shadowed_abusers": 54
+    },
+    {
+     "day": 26,
+     "online_auc": 0.9984327560764626,
+     "psi": 0.008410168065334853,
+     "shadowed_honest": 3,
+     "shadowed_abusers": 54
+    },
+    {
+     "day": 27,
+     "online_auc": 0.9959010847346567,
+     "psi": 0.007454520920897278,
+     "shadowed_honest": 3,
+     "shadowed_abusers": 54
+    },
+    {
+     "day": 28,
+     "online_auc": 0.9934325068870523,
+     "psi": 0.19698972129791142,
+     "shadowed_honest": 18,
+     "shadowed_abusers": 38
+    },
+    {
+     "day": 29,
+     "online_auc": 0.9797072422548004,
+     "psi": 0.7208263123374262,
+     "shadowed_honest": 33,
+     "shadowed_abusers": 23
+    },
+    {
+     "day": 30,
+     "online_auc": 0.9605655674063178,
+     "psi": 1.4633263287039868,
+     "shadowed_honest": 36,
+     "shadowed_abusers": 20
+    },
+    {
+     "day": 31,
+     "online_auc": 0.984335003079596,
+     "psi": 2.447755146742355,
+     "shadowed_honest": 1,
+     "shadowed_abusers": 55
+    },
+    {
+     "day": 32,
+     "online_auc": 0.9849711773401074,
+     "psi": 2.2915205378911114,
+     "shadowed_honest": 4,
+     "shadowed_abusers": 52
+    },
+    {
+     "day": 33,
+     "online_auc": 0.9739874057373863,
+     "psi": 3.5748220941148254,
+     "shadowed_honest": 10,
+     "shadowed_abusers": 46
+    },
+    {
+     "day": 34,
+     "online_auc": 0.959487612060341,
+     "psi": 5.976345373830814,
+     "shadowed_honest": 8,
+     "shadowed_abusers": 47
+    },
+    {
+     "day": 35,
+     "online_auc": 0.921796679197995,
+     "psi": 6.312747538569513,
+     "shadowed_honest": 25,
+     "shadowed_abusers": 30
+    },
+    {
+     "day": 36,
+     "online_auc": 0.9361033519553073,
+     "psi": 0.868275484719778,
+     "shadowed_honest": 26,
+     "shadowed_abusers": 29
+    },
+    {
+     "day": 37,
+     "online_auc": 0.9277884037811008,
+     "psi": 0.8460991093960966,
+     "shadowed_honest": 26,
+     "shadowed_abusers": 29
+    },
+    {
+     "day": 38,
+     "online_auc": 0.9278964211593607,
+     "psi": 0.895522913770801,
+     "shadowed_honest": 23,
+     "shadowed_abusers": 32
+    },
+    {
+     "day": 39,
+     "online_auc": 0.9260308983406447,
+     "psi": 0.8441826923473797,
+     "shadowed_honest": 23,
+     "shadowed_abusers": 32
+    },
+    {
+     "day": 40,
+     "online_auc": 0.9241518322235811,
+     "psi": 0.8457026593583941,
+     "shadowed_honest": 21,
+     "shadowed_abusers": 34
+    },
+    {
+     "day": 41,
+     "online_auc": 0.9398949350778074,
+     "psi": 1.0285839758855317,
+     "shadowed_honest": 20,
+     "shadowed_abusers": 35
+    },
+    {
+     "day": 42,
+     "online_auc": 0.9299042394178808,
+     "psi": 0.9418951297261371,
+     "shadowed_honest": 24,
+     "shadowed_abusers": 30
+    },
+    {
+     "day": 43,
+     "online_auc": 0.9722746727089627,
+     "psi": 0.8690134693604521,
+     "shadowed_honest": 13,
+     "shadowed_abusers": 41
+    },
+    {
+     "day": 44,
+     "online_auc": 0.9617098301308827,
+     "psi": 0.009377405018319017,
+     "shadowed_honest": 18,
+     "shadowed_abusers": 36
+    },
+    {
+     "day": 45,
+     "online_auc": 0.9551803506116786,
+     "psi": 0.00993623500230817,
+     "shadowed_honest": 17,
+     "shadowed_abusers": 37
+    },
+    {
+     "day": 46,
+     "online_auc": 0.9578426145818187,
+     "psi": 0.00934915647902061,
+     "shadowed_honest": 19,
+     "shadowed_abusers": 35
+    },
+    {
+     "day": 47,
+     "online_auc": 0.9712373874808634,
+     "psi": 0.009663273665370115,
+     "shadowed_honest": 13,
+     "shadowed_abusers": 41
+    },
+    {
+     "day": 48,
+     "online_auc": 0.964103507817119,
+     "psi": 0.011553101596158015,
+     "shadowed_honest": 15,
+     "shadowed_abusers": 39
+    },
+    {
+     "day": 49,
+     "online_auc": 0.9694682121181972,
+     "psi": 0.008310587476817876,
+     "shadowed_honest": 18,
+     "shadowed_abusers": 36
+    },
+    {
+     "day": 50,
+     "online_auc": 0.9935806351261592,
+     "psi": 0.006320470405153204,
+     "shadowed_honest": 2,
+     "shadowed_abusers": 52
+    },
+    {
+     "day": 51,
+     "online_auc": 0.9953905688447586,
+     "psi": 0.005901445774301559,
+     "shadowed_honest": 3,
+     "shadowed_abusers": 50
+    },
+    {
+     "day": 52,
+     "online_auc": 0.9945203881055174,
+     "psi": 0.0069415396105173294,
+     "shadowed_honest": 1,
+     "shadowed_abusers": 52
+    },
+    {
+     "day": 53,
+     "online_auc": 0.9965623110201424,
+     "psi": 0.010774040036565378,
+     "shadowed_honest": 3,
+     "shadowed_abusers": 50
+    },
+    {
+     "day": 54,
+     "online_auc": 0.9944114921223355,
+     "psi": 0.012055459525394543,
+     "shadowed_honest": 4,
+     "shadowed_abusers": 49
+    },
+    {
+     "day": 55,
+     "online_auc": 0.9945961453444075,
+     "psi": 0.008646680982388954,
+     "shadowed_honest": 3,
+     "shadowed_abusers": 50
+    }
+   ],
+   "platform_frozen": [
+    {
+     "day": 0,
+     "online_auc": 0.9649668151861134,
+     "psi": 0.0,
+     "shadowed_honest": 23,
+     "shadowed_abusers": 44
+    },
+    {
+     "day": 1,
+     "online_auc": 0.9738454311113253,
+     "psi": 0.011355333592446065,
+     "shadowed_honest": 23,
+     "shadowed_abusers": 43
+    },
+    {
+     "day": 2,
+     "online_auc": 0.9633467375173537,
+     "psi": 0.020970349767551938,
+     "shadowed_honest": 21,
+     "shadowed_abusers": 44
+    },
+    {
+     "day": 3,
+     "online_auc": 0.9697780003096095,
+     "psi": 0.03873326155343622,
+     "shadowed_honest": 21,
+     "shadowed_abusers": 44
+    },
+    {
+     "day": 4,
+     "online_auc": 0.9730503725464532,
+     "psi": 0.055121601098321246,
+     "shadowed_honest": 23,
+     "shadowed_abusers": 41
+    },
+    {
+     "day": 5,
+     "online_auc": 0.9705519885399965,
+     "psi": 0.07421738954982295,
+     "shadowed_honest": 22,
+     "shadowed_abusers": 42
+    },
+    {
+     "day": 6,
+     "online_auc": 0.9671191388432767,
+     "psi": 0.11128980940731598,
+     "shadowed_honest": 18,
+     "shadowed_abusers": 45
+    },
+    {
+     "day": 7,
+     "online_auc": 0.9732048204820483,
+     "psi": 0.07831536500275743,
+     "shadowed_honest": 16,
+     "shadowed_abusers": 47
+    },
+    {
+     "day": 8,
+     "online_auc": 0.969712912218061,
+     "psi": 0.06099968245738323,
+     "shadowed_honest": 13,
+     "shadowed_abusers": 49
+    },
+    {
+     "day": 9,
+     "online_auc": 0.9706732510964772,
+     "psi": 0.04824468874908555,
+     "shadowed_honest": 19,
+     "shadowed_abusers": 43
+    },
+    {
+     "day": 10,
+     "online_auc": 0.9633919926662959,
+     "psi": 0.041096338273891204,
+     "shadowed_honest": 23,
+     "shadowed_abusers": 38
+    },
+    {
+     "day": 11,
+     "online_auc": 0.9667410472897231,
+     "psi": 0.048613443421941696,
+     "shadowed_honest": 24,
+     "shadowed_abusers": 37
+    },
+    {
+     "day": 12,
+     "online_auc": 0.9642436715595292,
+     "psi": 0.037549722312380795,
+     "shadowed_honest": 23,
+     "shadowed_abusers": 38
+    },
+    {
+     "day": 13,
+     "online_auc": 0.9675645131904489,
+     "psi": 0.04319749476973154,
+     "shadowed_honest": 17,
+     "shadowed_abusers": 43
+    },
+    {
+     "day": 14,
+     "online_auc": 0.9688085991678224,
+     "psi": 0.0355321808285904,
+     "shadowed_honest": 18,
+     "shadowed_abusers": 42
+    },
+    {
+     "day": 15,
+     "online_auc": 0.9712886783567412,
+     "psi": 0.040912739565562836,
+     "shadowed_honest": 17,
+     "shadowed_abusers": 42
+    },
+    {
+     "day": 16,
+     "online_auc": 0.9671653815489433,
+     "psi": 0.039299660013554075,
+     "shadowed_honest": 19,
+     "shadowed_abusers": 40
+    },
+    {
+     "day": 17,
+     "online_auc": 0.9600622916149014,
+     "psi": 0.040349330276716486,
+     "shadowed_honest": 17,
+     "shadowed_abusers": 42
+    },
+    {
+     "day": 18,
+     "online_auc": 0.9668551902910334,
+     "psi": 0.02862706098628274,
+     "shadowed_honest": 14,
+     "shadowed_abusers": 44
+    },
+    {
+     "day": 19,
+     "online_auc": 0.9690997311498737,
+     "psi": 0.03314061556236477,
+     "shadowed_honest": 16,
+     "shadowed_abusers": 42
+    },
+    {
+     "day": 20,
+     "online_auc": 0.9668219832735963,
+     "psi": 0.03436956387527003,
+     "shadowed_honest": 15,
+     "shadowed_abusers": 43
+    },
+    {
+     "day": 21,
+     "online_auc": 0.9725224525868246,
+     "psi": 0.03986155139728078,
+     "shadowed_honest": 19,
+     "shadowed_abusers": 38
+    },
+    {
+     "day": 22,
+     "online_auc": 0.9667445612203744,
+     "psi": 0.04011620182889137,
+     "shadowed_honest": 18,
+     "shadowed_abusers": 39
+    },
+    {
+     "day": 23,
+     "online_auc": 0.9681579722625091,
+     "psi": 0.0444399249279335,
+     "shadowed_honest": 16,
+     "shadowed_abusers": 41
+    },
+    {
+     "day": 24,
+     "online_auc": 0.9711430419830434,
+     "psi": 0.036486999791261444,
+     "shadowed_honest": 15,
+     "shadowed_abusers": 42
+    },
+    {
+     "day": 25,
+     "online_auc": 0.967297144100403,
+     "psi": 0.0411582461954528,
+     "shadowed_honest": 12,
+     "shadowed_abusers": 45
+    },
+    {
+     "day": 26,
+     "online_auc": 0.9656536541676269,
+     "psi": 0.03759131184457478,
+     "shadowed_honest": 14,
+     "shadowed_abusers": 42
+    },
+    {
+     "day": 27,
+     "online_auc": 0.9653007685044641,
+     "psi": 0.036756054191923654,
+     "shadowed_honest": 17,
+     "shadowed_abusers": 39
+    },
+    {
+     "day": 28,
+     "online_auc": 0.9598842281269311,
+     "psi": 0.21057751604727673,
+     "shadowed_honest": 19,
+     "shadowed_abusers": 37
+    },
+    {
+     "day": 29,
+     "online_auc": 0.9554863961461892,
+     "psi": 0.7481891058785233,
+     "shadowed_honest": 20,
+     "shadowed_abusers": 35
+    },
+    {
+     "day": 30,
+     "online_auc": 0.940737829951948,
+     "psi": 1.5314794481110672,
+     "shadowed_honest": 30,
+     "shadowed_abusers": 25
+    },
+    {
+     "day": 31,
+     "online_auc": 0.9344555807529985,
+     "psi": 2.461981077431174,
+     "shadowed_honest": 25,
+     "shadowed_abusers": 30
+    },
+    {
+     "day": 32,
+     "online_auc": 0.9327195152899379,
+     "psi": 3.5166085825778426,
+     "shadowed_honest": 28,
+     "shadowed_abusers": 26
+    },
+    {
+     "day": 33,
+     "online_auc": 0.9250003168889114,
+     "psi": 5.012634381155924,
+     "shadowed_honest": 36,
+     "shadowed_abusers": 18
+    },
+    {
+     "day": 34,
+     "online_auc": 0.9073298130526721,
+     "psi": 7.601944414839774,
+     "shadowed_honest": 33,
+     "shadowed_abusers": 21
+    },
+    {
+     "day": 35,
+     "online_auc": 0.9133087643790821,
+     "psi": 7.369754263834943,
+     "shadowed_honest": 29,
+     "shadowed_abusers": 25
+    },
+    {
+     "day": 36,
+     "online_auc": 0.9214706008675859,
+     "psi": 7.053118299173807,
+     "shadowed_honest": 25,
+     "shadowed_abusers": 29
+    },
+    {
+     "day": 37,
+     "online_auc": 0.9177256146928494,
+     "psi": 7.249577435270926,
+     "shadowed_honest": 28,
+     "shadowed_abusers": 26
+    },
+    {
+     "day": 38,
+     "online_auc": 0.918546365914787,
+     "psi": 7.019919237229214,
+     "shadowed_honest": 25,
+     "shadowed_abusers": 29
+    },
+    {
+     "day": 39,
+     "online_auc": 0.9022162235347877,
+     "psi": 6.79387092764453,
+     "shadowed_honest": 26,
+     "shadowed_abusers": 28
+    },
+    {
+     "day": 40,
+     "online_auc": 0.8980111685299648,
+     "psi": 7.243842439145726,
+     "shadowed_honest": 30,
+     "shadowed_abusers": 23
+    },
+    {
+     "day": 41,
+     "online_auc": 0.903863776915725,
+     "psi": 7.463028193867202,
+     "shadowed_honest": 32,
+     "shadowed_abusers": 21
+    },
+    {
+     "day": 42,
+     "online_auc": 0.9232137471937094,
+     "psi": 7.270538812418499,
+     "shadowed_honest": 28,
+     "shadowed_abusers": 25
+    },
+    {
+     "day": 43,
+     "online_auc": 0.9179901085313916,
+     "psi": 7.056234247917806,
+     "shadowed_honest": 24,
+     "shadowed_abusers": 29
+    },
+    {
+     "day": 44,
+     "online_auc": 0.9136468119265426,
+     "psi": 7.153240356479769,
+     "shadowed_honest": 26,
+     "shadowed_abusers": 26
+    },
+    {
+     "day": 45,
+     "online_auc": 0.9110373289477768,
+     "psi": 7.0822620021045015,
+     "shadowed_honest": 20,
+     "shadowed_abusers": 32
+    },
+    {
+     "day": 46,
+     "online_auc": 0.9045548330142632,
+     "psi": 7.314382034754771,
+     "shadowed_honest": 28,
+     "shadowed_abusers": 24
+    },
+    {
+     "day": 47,
+     "online_auc": 0.9035696024953559,
+     "psi": 7.136310262405599,
+     "shadowed_honest": 29,
+     "shadowed_abusers": 23
+    },
+    {
+     "day": 48,
+     "online_auc": 0.9115823305765688,
+     "psi": 7.087734319916669,
+     "shadowed_honest": 26,
+     "shadowed_abusers": 26
+    },
+    {
+     "day": 49,
+     "online_auc": 0.91477259310761,
+     "psi": 7.196304806770154,
+     "shadowed_honest": 30,
+     "shadowed_abusers": 22
+    },
+    {
+     "day": 50,
+     "online_auc": 0.9172792366557648,
+     "psi": 7.20888981905779,
+     "shadowed_honest": 26,
+     "shadowed_abusers": 26
+    },
+    {
+     "day": 51,
+     "online_auc": 0.9159756192250952,
+     "psi": 7.551905055664219,
+     "shadowed_honest": 25,
+     "shadowed_abusers": 26
+    },
+    {
+     "day": 52,
+     "online_auc": 0.9173203893629792,
+     "psi": 7.354156943105998,
+     "shadowed_honest": 25,
+     "shadowed_abusers": 26
+    },
+    {
+     "day": 53,
+     "online_auc": 0.9142018769962732,
+     "psi": 7.214780112108823,
+     "shadowed_honest": 28,
+     "shadowed_abusers": 22
+    },
+    {
+     "day": 54,
+     "online_auc": 0.9128444572506287,
+     "psi": 7.2056367277036255,
+     "shadowed_honest": 24,
+     "shadowed_abusers": 26
+    },
+    {
+     "day": 55,
+     "online_auc": 0.92110740079211,
+     "psi": 7.136677136376757,
+     "shadowed_honest": 26,
+     "shadowed_abusers": 24
+    }
+   ],
+   "platform_no_shadow_pool": [
+    {
+     "day": 0,
+     "online_auc": 0.9649668151861134,
+     "psi": 0.0,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 1,
+     "online_auc": 0.9669172750568099,
+     "psi": 0.011261833982946428,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 2,
+     "online_auc": 0.96316099085217,
+     "psi": 0.017987951238014797,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 3,
+     "online_auc": 0.963842189744023,
+     "psi": 0.03146158614098346,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 4,
+     "online_auc": 0.9626045012209351,
+     "psi": 0.055193776109457596,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 5,
+     "online_auc": 0.9644474900413815,
+     "psi": 0.07338092812791347,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 6,
+     "online_auc": 0.9699357052243109,
+     "psi": 0.10084877442249676,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 7,
+     "online_auc": 0.9741316008305898,
+     "psi": 0.08027827144030314,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 8,
+     "online_auc": 0.977637163000453,
+     "psi": 0.056759635638189254,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 9,
+     "online_auc": 0.9747275282961471,
+     "psi": 0.06234912034912347,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 10,
+     "online_auc": 0.9973395737118889,
+     "psi": 0.05375477932127462,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 11,
+     "online_auc": 0.996779473100681,
+     "psi": 0.007700148763130647,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 12,
+     "online_auc": 0.9961337186596891,
+     "psi": 0.015215811229573802,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 13,
+     "online_auc": 0.9890856623548296,
+     "psi": 0.014458410886524357,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 14,
+     "online_auc": 0.9870177334761923,
+     "psi": 0.011378626264494431,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 15,
+     "online_auc": 0.9951861431492327,
+     "psi": 0.01924894286371504,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 16,
+     "online_auc": 0.9956193251444947,
+     "psi": 0.014413869640019325,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 17,
+     "online_auc": 0.9933292282430213,
+     "psi": 0.016341803056263357,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 18,
+     "online_auc": 0.9900270447598776,
+     "psi": 0.0119227652672086,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 19,
+     "online_auc": 0.9864880734902656,
+     "psi": 0.014667172704346086,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 20,
+     "online_auc": 0.9929902997076762,
+     "psi": 0.013028027501776562,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 21,
+     "online_auc": 0.9971145592377196,
+     "psi": 0.015075427912519276,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 22,
+     "online_auc": 0.9953683252345957,
+     "psi": 0.0163674322294392,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 23,
+     "online_auc": 0.9967577732386603,
+     "psi": 0.01105724727997952,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 24,
+     "online_auc": 0.988697832352825,
+     "psi": 0.01026483403713441,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 25,
+     "online_auc": 0.992174634838606,
+     "psi": 0.009141361070563328,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 26,
+     "online_auc": 0.9933469387755102,
+     "psi": 0.009809041207230333,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 27,
+     "online_auc": 0.9901494143454327,
+     "psi": 0.012755060952062584,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 28,
+     "online_auc": 0.9883831993430304,
+     "psi": 0.2129581149779054,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 29,
+     "online_auc": 0.9663908246225319,
+     "psi": 0.7598474529795234,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 30,
+     "online_auc": 0.9459571769914992,
+     "psi": 1.4664908732834925,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 31,
+     "online_auc": 0.948753280839895,
+     "psi": 2.4099148913677775,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 32,
+     "online_auc": 0.9184527200908545,
+     "psi": 2.332907727028932,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 33,
+     "online_auc": 0.8522381107299184,
+     "psi": 3.571746573933103,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 34,
+     "online_auc": 0.7606224694748509,
+     "psi": 6.067673804159294,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 35,
+     "online_auc": 0.9483795630928428,
+     "psi": 6.030349627501305,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 36,
+     "online_auc": 0.9534196340166489,
+     "psi": 0.864025322308351,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 37,
+     "online_auc": 0.9548606438493399,
+     "psi": 0.8449964160749159,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 38,
+     "online_auc": 0.9517366146322045,
+     "psi": 0.848537093320933,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 39,
+     "online_auc": 0.9722067953975849,
+     "psi": 0.8334407387034237,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 40,
+     "online_auc": 0.9682768489017962,
+     "psi": 0.0060722566326252645,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 41,
+     "online_auc": 0.9761888846802284,
+     "psi": 0.010653342988712712,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 42,
+     "online_auc": 0.9579170628245447,
+     "psi": 0.010302367938723614,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 43,
+     "online_auc": 0.9777383484499498,
+     "psi": 0.008982649660371309,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 44,
+     "online_auc": 0.9750972418017965,
+     "psi": 0.013932066729232763,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 45,
+     "online_auc": 0.9814174557733246,
+     "psi": 0.011392553026112029,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 46,
+     "online_auc": 0.9966721201755038,
+     "psi": 0.012641848989114642,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 47,
+     "online_auc": 0.9973262847945321,
+     "psi": 0.009497016725537965,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 48,
+     "online_auc": 0.9859834008878596,
+     "psi": 0.007185873400628447,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 49,
+     "online_auc": 0.9964575140505342,
+     "psi": 0.007215314993484,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 50,
+     "online_auc": 0.9965881443049804,
+     "psi": 0.004382908545879482,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 51,
+     "online_auc": 0.9976137303556658,
+     "psi": 0.006015834275499543,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 52,
+     "online_auc": 0.9973098330241187,
+     "psi": 0.010033124336017699,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 53,
+     "online_auc": 0.9945898778359512,
+     "psi": 0.008023631236256512,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 54,
+     "online_auc": 0.9960193113938186,
+     "psi": 0.01170778457054318,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    },
+    {
+     "day": 55,
+     "online_auc": 0.993419150614719,
+     "psi": 0.007998103271788078,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 0
+    }
+   ],
+   "platform_leaky_features": [
+    {
+     "day": 0,
+     "online_auc": 0.8282117330362944,
+     "psi": 0.0,
+     "shadowed_honest": 59,
+     "shadowed_abusers": 8
+    },
+    {
+     "day": 1,
+     "online_auc": 0.8362390626514771,
+     "psi": 0.006757312503148576,
+     "shadowed_honest": 53,
+     "shadowed_abusers": 13
+    },
+    {
+     "day": 2,
+     "online_auc": 0.8261230623220499,
+     "psi": 0.015553011140409434,
+     "shadowed_honest": 57,
+     "shadowed_abusers": 9
+    },
+    {
+     "day": 3,
+     "online_auc": 0.8117279231898239,
+     "psi": 0.030307235218213224,
+     "shadowed_honest": 57,
+     "shadowed_abusers": 8
+    },
+    {
+     "day": 4,
+     "online_auc": 0.8196925749097319,
+     "psi": 0.05609545723273327,
+     "shadowed_honest": 55,
+     "shadowed_abusers": 9
+    },
+    {
+     "day": 5,
+     "online_auc": 0.8192393292064895,
+     "psi": 0.08208370428110956,
+     "shadowed_honest": 54,
+     "shadowed_abusers": 10
+    },
+    {
+     "day": 6,
+     "online_auc": 0.8266993013160961,
+     "psi": 0.1028572226733854,
+     "shadowed_honest": 49,
+     "shadowed_abusers": 14
+    },
+    {
+     "day": 7,
+     "online_auc": 0.8213709062577677,
+     "psi": 0.0754485987537275,
+     "shadowed_honest": 55,
+     "shadowed_abusers": 8
+    },
+    {
+     "day": 8,
+     "online_auc": 0.8205377265591844,
+     "psi": 0.06937584618861209,
+     "shadowed_honest": 56,
+     "shadowed_abusers": 6
+    },
+    {
+     "day": 9,
+     "online_auc": 0.8208133976262052,
+     "psi": 0.06014136993271066,
+     "shadowed_honest": 56,
+     "shadowed_abusers": 6
+    },
+    {
+     "day": 10,
+     "online_auc": 0.9882860752245785,
+     "psi": 0.04060464565293849,
+     "shadowed_honest": 14,
+     "shadowed_abusers": 47
+    },
+    {
+     "day": 11,
+     "online_auc": 0.9876326083554999,
+     "psi": 0.015465388039752241,
+     "shadowed_honest": 17,
+     "shadowed_abusers": 44
+    },
+    {
+     "day": 12,
+     "online_auc": 0.9875643940853791,
+     "psi": 0.014937196986667962,
+     "shadowed_honest": 15,
+     "shadowed_abusers": 45
+    },
+    {
+     "day": 13,
+     "online_auc": 0.9884523687009023,
+     "psi": 0.013796562073625436,
+     "shadowed_honest": 11,
+     "shadowed_abusers": 49
+    },
+    {
+     "day": 14,
+     "online_auc": 0.9874261847727852,
+     "psi": 0.012991745096972342,
+     "shadowed_honest": 10,
+     "shadowed_abusers": 49
+    },
+    {
+     "day": 15,
+     "online_auc": 0.9852674930314681,
+     "psi": 0.006812873933029133,
+     "shadowed_honest": 8,
+     "shadowed_abusers": 50
+    },
+    {
+     "day": 16,
+     "online_auc": 0.9854116318464144,
+     "psi": 0.01073411122607246,
+     "shadowed_honest": 8,
+     "shadowed_abusers": 50
+    },
+    {
+     "day": 17,
+     "online_auc": 0.9889592380143704,
+     "psi": 0.009260379276973678,
+     "shadowed_honest": 4,
+     "shadowed_abusers": 53
+    },
+    {
+     "day": 18,
+     "online_auc": 0.9858235696931607,
+     "psi": 0.0075941516894339825,
+     "shadowed_honest": 6,
+     "shadowed_abusers": 47
+    },
+    {
+     "day": 19,
+     "online_auc": 0.986340080385439,
+     "psi": 0.010576810506849443,
+     "shadowed_honest": 4,
+     "shadowed_abusers": 49
+    },
+    {
+     "day": 20,
+     "online_auc": 0.987641888766324,
+     "psi": 0.008836760605795642,
+     "shadowed_honest": 5,
+     "shadowed_abusers": 51
+    },
+    {
+     "day": 21,
+     "online_auc": 0.9914039492106406,
+     "psi": 0.0072957391310744454,
+     "shadowed_honest": 3,
+     "shadowed_abusers": 48
+    },
+    {
+     "day": 22,
+     "online_auc": 0.9871700662826481,
+     "psi": 0.00576356596724624,
+     "shadowed_honest": 7,
+     "shadowed_abusers": 49
+    },
+    {
+     "day": 23,
+     "online_auc": 0.9854154617312512,
+     "psi": 0.006176938480536454,
+     "shadowed_honest": 4,
+     "shadowed_abusers": 52
+    },
+    {
+     "day": 24,
+     "online_auc": 0.9910540560310145,
+     "psi": 0.008238423726403777,
+     "shadowed_honest": 6,
+     "shadowed_abusers": 50
+    },
+    {
+     "day": 25,
+     "online_auc": 0.9897757506651463,
+     "psi": 0.009160970705007324,
+     "shadowed_honest": 4,
+     "shadowed_abusers": 51
+    },
+    {
+     "day": 26,
+     "online_auc": 0.9907384615384617,
+     "psi": 0.0081273263963608,
+     "shadowed_honest": 6,
+     "shadowed_abusers": 49
+    },
+    {
+     "day": 27,
+     "online_auc": 0.989797230114568,
+     "psi": 0.005032286357178013,
+     "shadowed_honest": 8,
+     "shadowed_abusers": 46
+    },
+    {
+     "day": 28,
+     "online_auc": 0.9905093762468413,
+     "psi": 0.2106003596336069,
+     "shadowed_honest": 4,
+     "shadowed_abusers": 50
+    },
+    {
+     "day": 29,
+     "online_auc": 0.9896862613744208,
+     "psi": 0.7203306364041836,
+     "shadowed_honest": 9,
+     "shadowed_abusers": 44
+    },
+    {
+     "day": 30,
+     "online_auc": 0.9848531385798467,
+     "psi": 1.4625477149488333,
+     "shadowed_honest": 13,
+     "shadowed_abusers": 40
+    },
+    {
+     "day": 31,
+     "online_auc": 0.9574016767006134,
+     "psi": 2.3829553780647243,
+     "shadowed_honest": 15,
+     "shadowed_abusers": 38
+    },
+    {
+     "day": 32,
+     "online_auc": 0.9379624674236783,
+     "psi": 2.2109088679769617,
+     "shadowed_honest": 19,
+     "shadowed_abusers": 34
+    },
+    {
+     "day": 33,
+     "online_auc": 0.9082791273950175,
+     "psi": 3.554864482268572,
+     "shadowed_honest": 20,
+     "shadowed_abusers": 32
+    },
+    {
+     "day": 34,
+     "online_auc": 0.8767825506084633,
+     "psi": 5.9155550036180475,
+     "shadowed_honest": 21,
+     "shadowed_abusers": 31
+    },
+    {
+     "day": 35,
+     "online_auc": 0.987136803874092,
+     "psi": 6.078933155389538,
+     "shadowed_honest": 3,
+     "shadowed_abusers": 46
+    },
+    {
+     "day": 36,
+     "online_auc": 0.9875512318155204,
+     "psi": 0.9190238996590119,
+     "shadowed_honest": 8,
+     "shadowed_abusers": 43
+    },
+    {
+     "day": 37,
+     "online_auc": 0.9890864652762195,
+     "psi": 0.8891414935958927,
+     "shadowed_honest": 5,
+     "shadowed_abusers": 46
+    },
+    {
+     "day": 38,
+     "online_auc": 0.9898311256770904,
+     "psi": 0.9190371553176647,
+     "shadowed_honest": 6,
+     "shadowed_abusers": 45
+    },
+    {
+     "day": 39,
+     "online_auc": 0.9904074987065948,
+     "psi": 0.9378694672854545,
+     "shadowed_honest": 4,
+     "shadowed_abusers": 47
+    },
+    {
+     "day": 40,
+     "online_auc": 0.9882838891959953,
+     "psi": 0.013483961867695508,
+     "shadowed_honest": 6,
+     "shadowed_abusers": 44
+    },
+    {
+     "day": 41,
+     "online_auc": 0.9911584248354556,
+     "psi": 0.014561759564716278,
+     "shadowed_honest": 2,
+     "shadowed_abusers": 40
+    },
+    {
+     "day": 42,
+     "online_auc": 0.9912460383653043,
+     "psi": 0.007470004622939243,
+     "shadowed_honest": 3,
+     "shadowed_abusers": 37
+    },
+    {
+     "day": 43,
+     "online_auc": 0.9896071128198968,
+     "psi": 0.012896596884439566,
+     "shadowed_honest": 4,
+     "shadowed_abusers": 41
+    },
+    {
+     "day": 44,
+     "online_auc": 0.9892443134928822,
+     "psi": 0.012438745087195615,
+     "shadowed_honest": 6,
+     "shadowed_abusers": 43
+    },
+    {
+     "day": 45,
+     "online_auc": 0.990345260514752,
+     "psi": 0.013455438388479287,
+     "shadowed_honest": 5,
+     "shadowed_abusers": 44
+    },
+    {
+     "day": 46,
+     "online_auc": 0.989279403353262,
+     "psi": 0.008360817322788735,
+     "shadowed_honest": 5,
+     "shadowed_abusers": 44
+    },
+    {
+     "day": 47,
+     "online_auc": 0.9896813701411401,
+     "psi": 0.010776107861209274,
+     "shadowed_honest": 8,
+     "shadowed_abusers": 41
+    },
+    {
+     "day": 48,
+     "online_auc": 0.9911235832064562,
+     "psi": 0.008702903222714506,
+     "shadowed_honest": 7,
+     "shadowed_abusers": 39
+    },
+    {
+     "day": 49,
+     "online_auc": 0.9887261750754637,
+     "psi": 0.01303448356545706,
+     "shadowed_honest": 8,
+     "shadowed_abusers": 39
+    },
+    {
+     "day": 50,
+     "online_auc": 0.9895866631457519,
+     "psi": 0.01253320745487249,
+     "shadowed_honest": 6,
+     "shadowed_abusers": 34
+    },
+    {
+     "day": 51,
+     "online_auc": 0.9891891514635474,
+     "psi": 0.010003458614372879,
+     "shadowed_honest": 3,
+     "shadowed_abusers": 37
+    },
+    {
+     "day": 52,
+     "online_auc": 0.9893719877532484,
+     "psi": 0.010438058582360413,
+     "shadowed_honest": 3,
+     "shadowed_abusers": 32
+    },
+    {
+     "day": 53,
+     "online_auc": 0.9747566596474695,
+     "psi": 0.011068752428000053,
+     "shadowed_honest": 5,
+     "shadowed_abusers": 30
+    },
+    {
+     "day": 54,
+     "online_auc": 0.9704970813022809,
+     "psi": 0.008908642901666167,
+     "shadowed_honest": 5,
+     "shadowed_abusers": 29
+    },
+    {
+     "day": 55,
+     "online_auc": 0.9632056827870173,
+     "psi": 0.01611629741533354,
+     "shadowed_honest": 10,
+     "shadowed_abusers": 24
+    }
+   ],
+   "platform_rep_matchmaking": [
+    {
+     "day": 0,
+     "online_auc": 0.95672633155993,
+     "psi": 0.0,
+     "shadowed_honest": 28,
+     "shadowed_abusers": 39
+    },
+    {
+     "day": 1,
+     "online_auc": 0.964324793557235,
+     "psi": 0.007762178878137428,
+     "shadowed_honest": 24,
+     "shadowed_abusers": 42
+    },
+    {
+     "day": 2,
+     "online_auc": 0.9644669693450181,
+     "psi": 0.007036890750779137,
+     "shadowed_honest": 12,
+     "shadowed_abusers": 53
+    },
+    {
+     "day": 3,
+     "online_auc": 0.9642551572220016,
+     "psi": 0.00440341495791551,
+     "shadowed_honest": 20,
+     "shadowed_abusers": 44
+    },
+    {
+     "day": 4,
+     "online_auc": 0.9596709728991,
+     "psi": 0.004493615072409487,
+     "shadowed_honest": 23,
+     "shadowed_abusers": 41
+    },
+    {
+     "day": 5,
+     "online_auc": 0.9658528870485392,
+     "psi": 0.005126044480193938,
+     "shadowed_honest": 15,
+     "shadowed_abusers": 48
+    },
+    {
+     "day": 6,
+     "online_auc": 0.9683813649746092,
+     "psi": 0.005884153030360821,
+     "shadowed_honest": 16,
+     "shadowed_abusers": 46
+    },
+    {
+     "day": 7,
+     "online_auc": 0.9713046442912341,
+     "psi": 0.008468191113226088,
+     "shadowed_honest": 20,
+     "shadowed_abusers": 41
+    },
+    {
+     "day": 8,
+     "online_auc": 0.9704498882265276,
+     "psi": 0.008803214296928989,
+     "shadowed_honest": 22,
+     "shadowed_abusers": 39
+    },
+    {
+     "day": 9,
+     "online_auc": 0.966548041772722,
+     "psi": 0.007926817061537096,
+     "shadowed_honest": 20,
+     "shadowed_abusers": 40
+    },
+    {
+     "day": 10,
+     "online_auc": 0.9780183956223076,
+     "psi": 0.013918882741802622,
+     "shadowed_honest": 1,
+     "shadowed_abusers": 58
+    },
+    {
+     "day": 11,
+     "online_auc": 0.9818888063230427,
+     "psi": 0.006173010856102719,
+     "shadowed_honest": 3,
+     "shadowed_abusers": 56
+    },
+    {
+     "day": 12,
+     "online_auc": 0.978969564441271,
+     "psi": 0.01585509617541397,
+     "shadowed_honest": 2,
+     "shadowed_abusers": 56
+    },
+    {
+     "day": 13,
+     "online_auc": 0.9825210505446318,
+     "psi": 0.008309467545349527,
+     "shadowed_honest": 4,
+     "shadowed_abusers": 53
+    },
+    {
+     "day": 14,
+     "online_auc": 0.9800709522123043,
+     "psi": 0.005903566762544031,
+     "shadowed_honest": 6,
+     "shadowed_abusers": 51
+    },
+    {
+     "day": 15,
+     "online_auc": 0.9914475308641977,
+     "psi": 0.006091524032404984,
+     "shadowed_honest": 8,
+     "shadowed_abusers": 48
+    },
+    {
+     "day": 16,
+     "online_auc": 0.9860427528042097,
+     "psi": 0.009817299104760058,
+     "shadowed_honest": 7,
+     "shadowed_abusers": 48
+    },
+    {
+     "day": 17,
+     "online_auc": 0.9949054226061186,
+     "psi": 0.004369427952795926,
+     "shadowed_honest": 5,
+     "shadowed_abusers": 50
+    },
+    {
+     "day": 18,
+     "online_auc": 0.9928035043804756,
+     "psi": 0.009740472275319118,
+     "shadowed_honest": 6,
+     "shadowed_abusers": 49
+    },
+    {
+     "day": 19,
+     "online_auc": 0.9777351832752794,
+     "psi": 0.011368914180162566,
+     "shadowed_honest": 6,
+     "shadowed_abusers": 48
+    },
+    {
+     "day": 20,
+     "online_auc": 0.9877450980392157,
+     "psi": 0.009504304752395363,
+     "shadowed_honest": 3,
+     "shadowed_abusers": 51
+    },
+    {
+     "day": 21,
+     "online_auc": 0.9859769871989643,
+     "psi": 0.012137002053200634,
+     "shadowed_honest": 3,
+     "shadowed_abusers": 50
+    },
+    {
+     "day": 22,
+     "online_auc": 0.9889745617503625,
+     "psi": 0.006403174800227158,
+     "shadowed_honest": 5,
+     "shadowed_abusers": 47
+    },
+    {
+     "day": 23,
+     "online_auc": 0.993960310612597,
+     "psi": 0.00824359789404499,
+     "shadowed_honest": 3,
+     "shadowed_abusers": 49
+    },
+    {
+     "day": 24,
+     "online_auc": 0.9829309188464119,
+     "psi": 0.007969643910584873,
+     "shadowed_honest": 1,
+     "shadowed_abusers": 51
+    },
+    {
+     "day": 25,
+     "online_auc": 0.9912482065997131,
+     "psi": 0.010066117161078195,
+     "shadowed_honest": 1,
+     "shadowed_abusers": 50
+    },
+    {
+     "day": 26,
+     "online_auc": 0.9917647470926159,
+     "psi": 0.008459085124239051,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 51
+    },
+    {
+     "day": 27,
+     "online_auc": 0.992683401299768,
+     "psi": 0.00936203690452989,
+     "shadowed_honest": 0,
+     "shadowed_abusers": 50
+    },
+    {
+     "day": 28,
+     "online_auc": 0.9867308384310903,
+     "psi": 0.2303669833583648,
+     "shadowed_honest": 6,
+     "shadowed_abusers": 43
+    },
+    {
+     "day": 29,
+     "online_auc": 0.9696336234797773,
+     "psi": 0.80521291171474,
+     "shadowed_honest": 11,
+     "shadowed_abusers": 38
+    },
+    {
+     "day": 30,
+     "online_auc": 0.9631948374520531,
+     "psi": 1.5804928758122982,
+     "shadowed_honest": 18,
+     "shadowed_abusers": 31
+    },
+    {
+     "day": 31,
+     "online_auc": 0.9579367193870548,
+     "psi": 2.497308579572954,
+     "shadowed_honest": 16,
+     "shadowed_abusers": 32
+    },
+    {
+     "day": 32,
+     "online_auc": 0.9429258060955001,
+     "psi": 2.2954863628073543,
+     "shadowed_honest": 13,
+     "shadowed_abusers": 35
+    },
+    {
+     "day": 33,
+     "online_auc": 0.9228840363993099,
+     "psi": 3.6535107179123116,
+     "shadowed_honest": 12,
+     "shadowed_abusers": 35
+    },
+    {
+     "day": 34,
+     "online_auc": 0.9044023461201374,
+     "psi": 6.383720099855264,
+     "shadowed_honest": 13,
+     "shadowed_abusers": 34
+    },
+    {
+     "day": 35,
+     "online_auc": 0.9668692539465891,
+     "psi": 6.364259128147858,
+     "shadowed_honest": 5,
+     "shadowed_abusers": 42
+    },
+    {
+     "day": 36,
+     "online_auc": 0.9762131591938543,
+     "psi": 0.870619913823245,
+     "shadowed_honest": 5,
+     "shadowed_abusers": 41
+    },
+    {
+     "day": 37,
+     "online_auc": 0.9682449212229776,
+     "psi": 0.8913014374522653,
+     "shadowed_honest": 7,
+     "shadowed_abusers": 39
+    },
+    {
+     "day": 38,
+     "online_auc": 0.9669609168588571,
+     "psi": 0.9632245135865355,
+     "shadowed_honest": 10,
+     "shadowed_abusers": 36
+    },
+    {
+     "day": 39,
+     "online_auc": 0.9671687019448212,
+     "psi": 0.9480713978844411,
+     "shadowed_honest": 10,
+     "shadowed_abusers": 36
+    },
+    {
+     "day": 40,
+     "online_auc": 0.9611759343664539,
+     "psi": 0.8810807858604848,
+     "shadowed_honest": 14,
+     "shadowed_abusers": 31
+    },
+    {
+     "day": 41,
+     "online_auc": 0.9607858929654336,
+     "psi": 0.8524108224170535,
+     "shadowed_honest": 13,
+     "shadowed_abusers": 32
+    },
+    {
+     "day": 42,
+     "online_auc": 0.9593398984459148,
+     "psi": 0.8677302790761426,
+     "shadowed_honest": 15,
+     "shadowed_abusers": 29
+    },
+    {
+     "day": 43,
+     "online_auc": 0.9539283825289745,
+     "psi": 0.8370713346353018,
+     "shadowed_honest": 15,
+     "shadowed_abusers": 29
+    },
+    {
+     "day": 44,
+     "online_auc": 0.962321849929212,
+     "psi": 0.8558006740894875,
+     "shadowed_honest": 15,
+     "shadowed_abusers": 29
+    },
+    {
+     "day": 45,
+     "online_auc": 0.9581515362616411,
+     "psi": 0.8988000873667141,
+     "shadowed_honest": 14,
+     "shadowed_abusers": 30
+    },
+    {
+     "day": 46,
+     "online_auc": 0.9604210330212845,
+     "psi": 0.909037459613107,
+     "shadowed_honest": 15,
+     "shadowed_abusers": 29
+    },
+    {
+     "day": 47,
+     "online_auc": 0.9744839780433868,
+     "psi": 0.8718280249303407,
+     "shadowed_honest": 11,
+     "shadowed_abusers": 33
+    },
+    {
+     "day": 48,
+     "online_auc": 0.9813036747631861,
+     "psi": 0.011542828989914966,
+     "shadowed_honest": 11,
+     "shadowed_abusers": 32
+    },
+    {
+     "day": 49,
+     "online_auc": 0.9799146420898104,
+     "psi": 0.011367657247935122,
+     "shadowed_honest": 12,
+     "shadowed_abusers": 31
+    },
+    {
+     "day": 50,
+     "online_auc": 0.9812744745464715,
+     "psi": 0.008367897019736337,
+     "shadowed_honest": 11,
+     "shadowed_abusers": 32
+    },
+    {
+     "day": 51,
+     "online_auc": 0.9843658740091781,
+     "psi": 0.011768578188663224,
+     "shadowed_honest": 12,
+     "shadowed_abusers": 30
+    },
+    {
+     "day": 52,
+     "online_auc": 0.9856910617460176,
+     "psi": 0.009504770139783656,
+     "shadowed_honest": 9,
+     "shadowed_abusers": 33
+    },
+    {
+     "day": 53,
+     "online_auc": 0.9876487129569543,
+     "psi": 0.006372122760271998,
+     "shadowed_honest": 9,
+     "shadowed_abusers": 33
+    },
+    {
+     "day": 54,
+     "online_auc": 0.9945520813351237,
+     "psi": 0.005865206500520317,
+     "shadowed_honest": 1,
+     "shadowed_abusers": 40
+    },
+    {
+     "day": 55,
+     "online_auc": 0.9944828549479713,
+     "psi": 0.010692031698090411,
+     "shadowed_honest": 2,
+     "shadowed_abusers": 35
+    }
+   ]
+  },
+  "shock_days": [
+   28
+  ]
+ },
+ "heldout": null,
+ "serving": {
+  "one_at_a_time": {
+   "requests": 1000,
+   "concurrency": 1,
+   "throughput_rps": 349.99864848021116,
+   "errors": 0,
+   "lobby": {
+    "p50_ms": 1.710183499994855,
+    "p95_ms": 3.365997300028311,
+    "p99_ms": 5.599666410045072,
+    "n": 500
+   },
+   "score": {
+    "p50_ms": 3.1241674999478164,
+    "p95_ms": 5.315191699946806,
+    "p99_ms": 13.92665005002413,
+    "n": 500
+   }
+  },
+  "under_load": {
+   "requests": 3000,
+   "concurrency": 32,
+   "throughput_rps": 220.81454851456388,
+   "errors": 0,
+   "lobby": {
+    "p50_ms": 58.406939000064995,
+    "p95_ms": 84.34723440004177,
+    "p99_ms": 96.35563991009235,
+    "n": 1500
+   },
+   "score": {
+    "p50_ms": 226.66320899998027,
+    "p95_ms": 290.2880927000865,
+    "p99_ms": 356.1017701200307,
+    "n": 1500
+   }
+  },
+  "note": "One uvicorn worker on a 2-core CPU container; each scoring request carries 20 players.",
+  "model": {
+   "trained_day": 48,
+   "seed": 1,
+   "offline_auc": 0.942481884057971
+  }
+ },
+ "claims": [
+  {
+   "id": "fairer_games",
+   "owner": "matchmaking",
+   "claim": "The platform raises the share of fair games (favourite's true chance at most 65%) by at least 10 points over today.",
+   "value": 0.20068568922834074,
+   "against": 0.1,
+   "passed": true
+  },
+  {
+   "id": "matchmaking_alone_matters",
+   "owner": "matchmaking",
+   "claim": "With the same integrity model, skill matchmaking adds at least 10 points of fair games over rep matchmaking.",
+   "value": 0.19625878644300043,
+   "against": 0.1,
+   "passed": true
+  },
+  {
+   "id": "smurfs_contained",
+   "owner": "matchmaking",
+   "claim": "Fewer than 35% of games with a smurf in them are lopsided (today's setup is above 50%).",
+   "value": 0.20784268663897867,
+   "against": 0.35,
+   "passed": true
+  },
+  {
+   "id": "players_stay",
+   "owner": "product",
+   "claim": "The platform keeps at least 3 more points of honest players to the end of the season than today.",
+   "value": 0.04794288960468956,
+   "against": 0.03,
+   "passed": true
+  },
+  {
+   "id": "more_games",
+   "owner": "product",
+   "claim": "Honest players play at least 5% more games than under today's setup.",
+   "value": 0.0827003607869444,
+   "against": 0.05,
+   "passed": true
+  },
+  {
+   "id": "fewer_cheated_games",
+   "owner": "integrity",
+   "claim": "Honest players meet a cheater less often than under today's report-driven reviews (interval above zero).",
+   "value": -0.06254621219763351,
+   "against": 0.0,
+   "passed": false
+  },
+  {
+   "id": "retraining_pays",
+   "owner": "mlops",
+   "claim": "Retraining on drift and on schedule cuts cheated games against a frozen model (interval above zero).",
+   "value": 0.05889121958867852,
+   "against": 0.0,
+   "passed": true
+  },
+  {
+   "id": "shadow_pool_pays",
+   "owner": "integrity",
+   "claim": "Holding suspects in a shadow pool until review cuts cheated games against review-only (interval above zero).",
+   "value": 0.14258968432720842,
+   "against": 0.0,
+   "passed": true
+  },
+  {
+   "id": "point_in_time_pays",
+   "owner": "mlops",
+   "claim": "Point-in-time training features cut cheated games against leaky features (interval above zero).",
+   "value": 0.1623789240994236,
+   "against": 0.0,
+   "passed": true
+  },
+  {
+   "id": "leaky_looks_better_offline",
+   "owner": "mlops",
+   "claim": "Leaky features report a higher AUC offline than the model achieves online.",
+   "value": 0.030650215405836456,
+   "against": 0.0,
+   "passed": true
+  },
+  {
+   "id": "few_false_bans",
+   "owner": "integrity",
+   "claim": "Under 10 honest players per 10,000 are wrongly banned.",
+   "value": 3.423580571733172,
+   "against": 10.0,
+   "passed": true
+  },
+  {
+   "id": "model_survives_the_patch",
+   "owner": "mlops",
+   "claim": "After the patch, the serving model still ranks abusers above honest players with AUC of at least 0.90.",
+   "value": 0.9626926201705442,
+   "against": 0.9,
+   "passed": true
+  }
+ ],
+ "names": {
+  "today": "Today's setup",
+  "ratings_rules": "Ratings + rules",
+  "platform": "Platform",
+  "platform_frozen": "Platform, model never retrained",
+  "platform_no_shadow_pool": "Platform, no shadow pool",
+  "platform_leaky_features": "Platform, leaky training features",
+  "platform_rep_matchmaking": "Platform integrity, rep matchmaking"
+ },
+ "what": {
+  "today": "Matchmaking by rep; review when a player gets 3 reports in a week",
+  "ratings_rules": "Elo ratings; fixed thresholds on telemetry send players to review",
+  "platform": "Uncertainty-aware ratings and balanced teams; integrity model with shadow pool, review gate, drift-triggered retraining and a shadow-tested registry",
+  "platform_frozen": "As the platform, but the first model is never replaced",
+  "platform_no_shadow_pool": "As the platform, but suspects keep playing normal games until reviewed",
+  "platform_leaky_features": "As the platform, but trained on features that include days after each review",
+  "platform_rep_matchmaking": "The platform's integrity with today's rep matchmaking"
+ },
+ "shocks": {
+  "dev": "- day 28: shooting patch: everyone's perfect-release rate rises by 12 points",
+  "heldout": "- day 20: netcode patch: honest players' lag spikes triple\n- day 35: a new macro script spreads: three times as many macro accounts arrive\n- day 42: season launch: four times as many new players for a week"
+ }
+}

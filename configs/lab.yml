@@ -1,0 +1,41 @@
+seeds:
+  dev: [1, 2, 3]
+  heldout: [101, 102, 103]
+
+designs:
+  today: {matchmaking: rep, integrity: reports}
+  ratings_rules: {matchmaking: elo, integrity: rules}
+  platform: {matchmaking: skill, integrity: model}
+  platform_frozen: {matchmaking: skill, integrity: model, retrain: false}
+  platform_no_shadow_pool: {matchmaking: skill, integrity: model, shadow_pool: false}
+  platform_leaky_features: {matchmaking: skill, integrity: model, leaky: true}
+  platform_rep_matchmaking: {matchmaking: rep, integrity: model}
+
+primary: platform
+baseline: today
+
+matchmaking:
+  rep_bucket: 60                 # rep matchmaking groups players by rep (games plus wins) in buckets of this size
+  elo_k: 0.08
+  skill_k: 0.30                  # uncertainty-aware: a new account's rating moves fast, then settles
+  skill_var_floor: 0.15
+  skill_var_decay: 0.92
+
+integrity:
+  report_threshold: 3            # reports in 7 days that send a player to review
+  rules: {perfect_release: 0.25, lag_spikes: 1.8, idle_rate: 0.4}
+  window_days: 7
+  # Reports reach review on their own path. Keeping them out of the model stops it learning "was reported" from
+  # labels that reports produced, and makes it look at telemetry.
+  model_features: [perfect_release, lag_spikes, idle_rate, games_per_day, win_rate]
+  review_from: 0.50              # model probability that puts a player in the review queue
+  shadow_from: 0.80              # model probability that moves a player to the shadow pool until reviewed
+  shadow_max_share: 0.02         # but never more than this share of scored players (keeps honest players out)
+  retrain_every: 7
+  drift_psi: 0.20                # retrain early when any model feature's PSI against training is above this
+  shadow_days: 3                 # a new model scores in shadow this long before it can replace the champion
+  promote_margin: 0.01           # challenger AUC on newly reviewed players may be at most this much below the champion's
+
+serving:
+  requests: 3000
+  concurrency: 32

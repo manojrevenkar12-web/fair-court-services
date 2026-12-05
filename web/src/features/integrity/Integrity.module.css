@@ -1,0 +1,10 @@
+.fig { margin: 0; background: var(--card); border: 1px solid var(--rule); border-radius: var(--radius); padding: var(--s4); }
+svg { width: 100%; height: auto; display: block; }
+.grid { stroke: var(--rule); }
+.tick { font-size: 11px; fill: var(--ink-faint); }
+.axis { font-size: 12px; fill: var(--ink-soft); }
+.label { font-size: 12px; fill: var(--ink-soft); }
+.dot { stroke: var(--card); stroke-width: 2; }
+.platform { fill: var(--platform); }
+.today { fill: var(--today); }
+.other { fill: var(--other); }

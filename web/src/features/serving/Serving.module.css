@@ -1,0 +1,11 @@
+.wrap { background: var(--card); border: 1px solid var(--rule); border-radius: var(--radius); padding: var(--s5); display: grid; gap: var(--s5); }
+.block { display: grid; gap: var(--s3); }
+.block h3 { font-size: var(--step-1); }
+.block h3 span { font-family: var(--body); font-size: var(--step--1); font-weight: 400; color: var(--ink-soft); }
+.row { display: grid; grid-template-columns: 220px 1fr 130px; gap: var(--s3); align-items: center; font-size: var(--step--1); }
+.row span:last-child { text-align: right; }
+.track { position: relative; height: 14px; background: var(--paper); border-radius: 3px; }
+.p99, .p50 { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 3px; }
+.p99 { background: var(--platform-tint); }
+.p50 { background: var(--platform); }
+.note { font-size: var(--step--1); color: var(--ink-faint); }

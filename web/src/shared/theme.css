@@ -1,0 +1,42 @@
+/* fair-court console tokens. Light only. Platform = court orange; today = slate blue; other designs = neutral. */
+:root {
+  --paper: #eef0f4;
+  --card: #fbfbfd;
+  --ink: #141a2b;
+  --ink-soft: #454c5e;
+  --ink-faint: #6b7283;
+  --rule: #d6dae3;
+  --focus: #3f5a99;
+
+  --platform: #c2410c;
+  --platform-tint: #f7dccd;
+  --today: #3f5a99;
+  --other: #7b8190;
+  --good: #1f6b43;
+  --bad: #a42a1f;
+
+  --display: "Archivo Variable", "Archivo", system-ui, sans-serif;
+  --body: "IBM Plex Sans", system-ui, sans-serif;
+
+  --step--1: 0.875rem;
+  --step-0: 1rem;
+  --step-1: 1.25rem;
+  --step-2: 1.6rem;
+  --step-3: 2.3rem;
+  --step-4: clamp(2.6rem, 6vw, 5rem);
+
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px; --s8: 72px;
+  --radius: 10px;
+  --measure: 64ch;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); }
+body { margin: 0; font-family: var(--body); font-size: var(--step-0); line-height: 1.55; -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { font-family: var(--display); font-variation-settings: "wdth" 112; line-height: 1.04; margin: 0; letter-spacing: -0.015em; }
+p { margin: 0; }
+button { font: inherit; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.num { font-variant-numeric: tabular-nums; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }

@@ -1,0 +1,44 @@
+{
+ "one_at_a_time": {
+  "requests": 1000,
+  "concurrency": 1,
+  "throughput_rps": 349.99864848021116,
+  "errors": 0,
+  "lobby": {
+   "p50_ms": 1.710183499994855,
+   "p95_ms": 3.365997300028311,
+   "p99_ms": 5.599666410045072,
+   "n": 500
+  },
+  "score": {
+   "p50_ms": 3.1241674999478164,
+   "p95_ms": 5.315191699946806,
+   "p99_ms": 13.92665005002413,
+   "n": 500
+  }
+ },
+ "under_load": {
+  "requests": 3000,
+  "concurrency": 32,
+  "throughput_rps": 220.81454851456388,
+  "errors": 0,
+  "lobby": {
+   "p50_ms": 58.406939000064995,
+   "p95_ms": 84.34723440004177,
+   "p99_ms": 96.35563991009235,
+   "n": 1500
+  },
+  "score": {
+   "p50_ms": 226.66320899998027,
+   "p95_ms": 290.2880927000865,
+   "p99_ms": 356.1017701200307,
+   "n": 1500
+  }
+ },
+ "note": "One uvicorn worker on a 2-core CPU container; each scoring request carries 20 players.",
+ "model": {
+  "trained_day": 48,
+  "seed": 1,
+  "offline_auc": 0.942481884057971
+ }
+}

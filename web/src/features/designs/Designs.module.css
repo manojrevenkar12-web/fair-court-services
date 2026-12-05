@@ -1,0 +1,17 @@
+.wrap { background: var(--card); border: 1px solid var(--rule); border-radius: var(--radius); padding: var(--s5); display: grid; gap: var(--s3); }
+.tabs { display: flex; flex-wrap: wrap; gap: var(--s2); }
+.tabs button { border: 1px solid var(--rule); background: transparent; border-radius: 999px; padding: var(--s1) var(--s4); cursor: pointer; color: var(--ink-soft); }
+.tabs .on { background: var(--ink); border-color: var(--ink); color: var(--card); }
+.hint { font-size: var(--step--1); color: var(--ink-faint); }
+.list { list-style: none; margin: 0; padding: 0; }
+.row { display: grid; grid-template-columns: minmax(220px, 1.2fr) 1.4fr 72px; gap: var(--s4); align-items: center; padding: var(--s3) 0; border-top: 1px solid var(--rule); }
+.name { font-weight: 600; }
+.what { font-size: var(--step--1); color: var(--ink-soft); line-height: 1.4; }
+.cell { position: relative; height: 22px; }
+.bar { position: absolute; left: 0; top: 6px; height: 10px; border-radius: 0 4px 4px 0; background: var(--other); }
+.ci { position: absolute; top: 10px; height: 2px; background: var(--ink); }
+.val { text-align: right; font-weight: 600; }
+.platform .bar { background: var(--platform); }
+.platform .name { color: var(--platform); }
+.today .bar { background: var(--today); }
+@media (max-width: 760px) { .row { grid-template-columns: 1fr 64px; } .row > div:first-child { grid-column: 1 / -1; } }
