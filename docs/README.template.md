@@ -37,17 +37,20 @@ Review capacity is {{review_capacity}} players a day; every ban is a person's de
 (they confirm 1% of the honest players they look at).
 
 - **Against today's report-driven reviews, honest players meet a cheater {{exposure_vs_today}} less often.**
-- **Fixed rules are a strong baseline here, and that is worth saying:** the platform's change against them is
-  {{exposure_vs_rules}}. Rules ban sooner but bury reviewers in a queue, and they move with every patch that shifts
-  the telemetry.
-- **The shadow pool is the biggest single lever:** suspects play each other until a person has looked, which cuts
+- **Against fixed rules, honest players meet a cheater {{exposure_vs_rules}} less often.** Rules are strong while
+  the telemetry matches their thresholds and ban sooner, but they bury reviewers in a queue and break when a patch
+  moves the telemetry: on the held-out netcode patch they banned far fewer abusers and more honest players
+  ([held-out log](docs/HELDOUT_LOG.md)).
+- **The shadow pool matters most among the platform's parts:** suspects play each other until a person has looked, which cuts
   cheated games by {{exposure_vs_shadow}} against review-only. At most {{shadow_max}} of scored players can be in it.
 
 ### MLOps
 
 {{mlops_table}}
 
-- **A model that is never retrained decays** after the patch; retraining cuts cheated games by {{exposure_vs_frozen}}.
+- **A model that is never retrained decays** after a patch. Retraining cuts cheated games by {{exposure_vs_frozen}}
+  on average, but across three held-out seasons the interval crosses zero, so that claim failed
+  ([held-out log](docs/HELDOUT_LOG.md)).
 - **Leaky training features look better offline than they are:** AUC {{leaky_offline}} on its own data. Trained on
   windows that include the days after each review, the model learns from what happened next, and live it lets
   more cheaters through: the point-in-time platform has {{exposure_vs_leaky}} fewer cheated games.

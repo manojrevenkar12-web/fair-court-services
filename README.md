@@ -10,7 +10,7 @@
 
 The players are simulated, with an answer key: each one has a true skill and a true kind (honest, smurf, macro
 user, lag-switcher, AFK farmer). Every design plays the same seasons, and the results below are from
-the development seasons.
+three held-out seasons with shocks not seen while building, run once.
 
 ![console](docs/screenshots/console.png)
 
@@ -20,78 +20,81 @@ the development seasons.
 
 | Design | Fair games | Lopsided games | Lopsided when a smurf plays | Honest players kept | Honest player-games |
 |---|---:|---:|---:|---:|---:|
-| Today's setup | 39.5% | 36.3% | 57% | 48.9% | 333k |
-| Ratings + rules | 61.0% | 15.1% | 21% | 59.2% | 372k |
-| **Platform** | 62.0% | 14.6% | 21% | 59.0% | 373k |
-| Platform, model never retrained | 59.3% | 16.7% | 24% | 54.1% | 367k |
-| Platform, no shadow pool | 60.0% | 16.2% | 23% | 53.0% | 360k |
-| Platform, leaky training features | 58.5% | 17.4% | 26% | 52.2% | 356k |
-| Platform integrity, rep matchmaking | 39.9% | 36.0% | 56% | 48.0% | 338k |
+| Today's setup | 39.7% | 35.9% | 56% | 51.3% | 361k |
+| Ratings + rules | 58.7% | 17.0% | 26% | 53.6% | 388k |
+| **Platform** | 61.6% | 14.7% | 21% | 60.8% | 402k |
+| Platform, model never retrained | 60.8% | 15.3% | 21% | 58.4% | 398k |
+| Platform, no shadow pool | 59.5% | 16.4% | 24% | 54.2% | 384k |
+| Platform, leaky training features | 59.0% | 16.7% | 23% | 55.2% | 387k |
+| Platform integrity, rep matchmaking | 40.1% | 35.8% | 57% | 51.6% | 367k |
 
 A game is fair when the favourite's true chance, from skill alone, is at most 65%, and lopsided above 75%.
 
-- **Fair games rise from 39% to 62%.** Rep rewards time played, not skill, so today's
+- **Fair games rise from 40% to 62%.** Rep rewards time played, not skill, so today's
   matchmaker puts strong newcomers and smurfs among beginners. Games with a smurf in them are lopsided
-  57% of the time today and 21% with ratings that move fast while an account is new.
+  56% of the time today and 21% with ratings that move fast while an account is new.
 - **Players stay.** Losing lopsided games, losing to cheaters and carrying AFK teammates make honest players quit.
-  The platform keeps +10.1 pts more of them to the end of the season, and they play 11.8% more
+  The platform keeps +9.4 pts more of them to the end of the season, and they play 11.5% more
   games.
 
 ### Integrity
 
 | Design | Honest games vs a cheater | With an AFK farmer | Abusers banned | Days to ban | False bans per 10k | Honest days in shadow pool per 1k | Reviews that were abusers | Left in review queue per day |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Today's setup | 11.4% | 2.4% | 86% | 7.0 | 5.5 | 0 | 75% | 9 |
-| Ratings + rules | 8.0% | 5.1% | 87% | 0.7 | 7.5 | 0 | 73% | 385 |
-| **Platform** | 8.4% | 2.0% | 90% | 5.3 | 3.4 | 179 | 73% | 251 |
-| Platform, model never retrained | 11.7% | 3.2% | 70% | 5.7 | 10.9 | 307 | 55% | 910 |
-| Platform, no shadow pool | 13.0% | 2.9% | 87% | 6.7 | 2.7 | 0 | 71% | 217 |
-| Platform, leaky training features | 14.2% | 2.4% | 78% | 1.0 | 5.5 | 229 | 60% | 178 |
-| Platform integrity, rep matchmaking | 10.9% | 2.5% | 85% | 5.3 | 0.0 | 152 | 69% | 235 |
+| Today's setup | 10.4% | 2.0% | 78% | 6.0 | 3.8 | 0 | 75% | 6 |
+| Ratings + rules | 13.3% | 5.0% | 34% | 1.7 | 14.7 | 0 | 25% | 241 |
+| **Platform** | 7.8% | 1.7% | 81% | 3.3 | 7.0 | 124 | 72% | 154 |
+| Platform, model never retrained | 10.1% | 1.4% | 73% | 4.7 | 4.5 | 220 | 63% | 314 |
+| Platform, no shadow pool | 12.3% | 2.4% | 80% | 4.7 | 1.9 | 0 | 70% | 144 |
+| Platform, leaky training features | 11.9% | 2.0% | 76% | 0.3 | 3.8 | 209 | 65% | 146 |
+| Platform integrity, rep matchmaking | 8.6% | 1.7% | 80% | 4.3 | 6.4 | 128 | 71% | 162 |
 
 Review capacity is 10 players a day; every ban is a person's decision, and reviewers make mistakes
 (they confirm 1% of the honest players they look at).
 
-- **Against today's report-driven reviews, honest players meet a cheater 27% less often.**
-- **Fixed rules are a strong baseline here, and that is worth saying:** the platform's change against them is
-  -4%. Rules ban sooner but bury reviewers in a queue, and they move with every patch that shifts
-  the telemetry.
-- **The shadow pool is the biggest single lever:** suspects play each other until a person has looked, which cuts
+- **Against today's report-driven reviews, honest players meet a cheater 24% less often.**
+- **Against fixed rules, honest players meet a cheater 41% less often.** Rules are strong while
+  the telemetry matches their thresholds and ban sooner, but they bury reviewers in a queue and break when a patch
+  moves the telemetry: on the held-out netcode patch they banned far fewer abusers and more honest players
+  ([held-out log](docs/HELDOUT_LOG.md)).
+- **The shadow pool matters most among the platform's parts:** suspects play each other until a person has looked, which cuts
   cheated games by 36% against review-only. At most 2% of scored players can be in it.
 
 ### MLOps
 
 | Design | AUC offline (own training data) | AUC live, before the shock | AUC live, after | Models promoted | Rejected in shadow | Retrains started by drift |
 |---|---:|---:|---:|---:|---:|---:|
-| **Platform** | 0.943 | 0.986 | 0.963 | 8.3 | 0.7 | 2.0 |
-| Platform, model never retrained | 0.953 | 0.974 | 0.790 | 1.0 | 0.0 | 0.0 |
-| Platform, no shadow pool | 0.935 | 0.985 | 0.972 | 7.7 | 1.7 | 1.7 |
-| Platform, leaky training features | 0.978 | 0.948 | 0.948 | 7.3 | 2.3 | 1.7 |
-| Platform integrity, rep matchmaking | 0.924 | 0.982 | 0.966 | 7.3 | 2.3 | 1.7 |
+| **Platform** | 0.929 | 0.986 | 0.977 | 7.3 | 2.0 | 1.3 |
+| Platform, model never retrained | 0.941 | 0.987 | 0.963 | 1.0 | 0.0 | 0.0 |
+| Platform, no shadow pool | 0.938 | 0.988 | 0.979 | 8.3 | 0.7 | 1.7 |
+| Platform, leaky training features | 0.978 | 0.951 | 0.921 | 7.7 | 1.7 | 1.7 |
+| Platform integrity, rep matchmaking | 0.939 | 0.987 | 0.980 | 7.3 | 1.7 | 1.0 |
 
-- **A model that is never retrained decays** after the patch; retraining cuts cheated games by 29%.
+- **A model that is never retrained decays** after a patch. Retraining cuts cheated games by 20%
+  on average, but across three held-out seasons the interval crosses zero, so that claim failed
+  ([held-out log](docs/HELDOUT_LOG.md)).
 - **Leaky training features look better offline than they are:** AUC 0.978 on its own data. Trained on
   windows that include the days after each review, the model learns from what happened next, and live it lets
-  more cheaters through: the point-in-time platform has 41% fewer cheated games.
+  more cheaters through: the point-in-time platform has 33% fewer cheated games.
 - The online store is updated incrementally and is checked against the offline point-in-time query in the tests.
 
 ### Paired comparisons
 
 | Comparison (same seeds) | Mean | 95% interval |
 |---|---:|---:|
-| Fair games, platform minus today | +22.5 pts | +20.1 pts to +24.9 pts |
-| Fair games, skill minus rep matchmaking (same integrity) | +22.1 pts | +19.6 pts to +24.5 pts |
-| Honest players kept, platform minus today | +10.1 pts | +4.8 pts to +15.5 pts |
-| Honest player-games, platform vs today | 11.8% | 8.3% to 15.4% |
-| Fewer games against a cheater than today | 27.1% | -6.3% to 60.5% |
-| Fewer games against a cheater than ratings + rules | -3.9% | -41.2% to 33.3% |
-| Fewer games against a cheater than a frozen model | 29.3% | 5.9% to 52.7% |
-| Fewer games against a cheater than without the shadow pool | 36.1% | 14.3% to 57.9% |
-| Fewer games against a cheater than with leaky features | 41.2% | 16.2% to 66.2% |
-| False bans per 10k, platform minus rules | -4.099 | -17.566 to 9.368 |
-| Live AUC after the shock, platform minus frozen | 0.173 | -0.105 to 0.451 |
-| Leaky model: offline AUC minus live AUC | 0.031 | 0.018 to 0.043 |
-| Platform: offline AUC minus live AUC | -0.031 | -0.059 to -0.003 |
+| Fair games, platform minus today | +21.9 pts | +17.6 pts to +26.2 pts |
+| Fair games, skill minus rep matchmaking (same integrity) | +21.5 pts | +18.4 pts to +24.6 pts |
+| Honest players kept, platform minus today | +9.4 pts | +6.6 pts to +12.3 pts |
+| Honest player-games, platform vs today | 11.5% | 8.5% to 14.5% |
+| Fewer games against a cheater than today | 24.2% | 16.1% to 32.3% |
+| Fewer games against a cheater than ratings + rules | 40.5% | 33.6% to 47.4% |
+| Fewer games against a cheater than a frozen model | 20.1% | -23.8% to 63.9% |
+| Fewer games against a cheater than without the shadow pool | 36.1% | 26.4% to 45.8% |
+| Fewer games against a cheater than with leaky features | 33.5% | 20.5% to 46.4% |
+| False bans per 10k, platform minus rules | -7.713 | -34.393 to 18.968 |
+| Live AUC after the shock, platform minus frozen | 0.015 | -0.030 to 0.059 |
+| Leaky model: offline AUC minus live AUC | 0.046 | -0.066 to 0.158 |
+| Platform: offline AUC minus live AUC | -0.051 | -0.070 to -0.033 |
 
 ### Serving
 
@@ -114,22 +117,30 @@ Written in [`configs/evals.yml`](configs/evals.yml) on the development seasons b
 
 |  | Claim | Measured | Against |
 |---|---|---:|---:|
-| ✅ | The platform raises the share of fair games (favourite's true chance at most 65%) by at least 10 points over today. | 0.201 | 0.100 |
-| ✅ | With the same integrity model, skill matchmaking adds at least 10 points of fair games over rep matchmaking. | 0.196 | 0.100 |
-| ✅ | Fewer than 35% of games with a smurf in them are lopsided (today's setup is above 50%). | 0.208 | 0.350 |
-| ✅ | The platform keeps at least 3 more points of honest players to the end of the season than today. | 0.048 | 0.030 |
-| ✅ | Honest players play at least 5% more games than under today's setup. | 0.083 | 0.050 |
-| ❌ | Honest players meet a cheater less often than under today's report-driven reviews (interval above zero). | -0.063 | 0.000 |
-| ✅ | Retraining on drift and on schedule cuts cheated games against a frozen model (interval above zero). | 0.059 | 0.000 |
-| ✅ | Holding suspects in a shadow pool until review cuts cheated games against review-only (interval above zero). | 0.143 | 0.000 |
-| ✅ | Point-in-time training features cut cheated games against leaky features (interval above zero). | 0.162 | 0.000 |
-| ✅ | Leaky features report a higher AUC offline than the model achieves online. | 0.031 | 0.000 |
-| ✅ | Under 10 honest players per 10,000 are wrongly banned. | 3.424 | 10.000 |
-| ✅ | After the patch, the serving model still ranks abusers above honest players with AUC of at least 0.90. | 0.963 | 0.900 |
+| ✅ | The platform raises the share of fair games (favourite's true chance at most 65%) by at least 10 points over today. | 0.176 | 0.100 |
+| ✅ | With the same integrity model, skill matchmaking adds at least 10 points of fair games over rep matchmaking. | 0.184 | 0.100 |
+| ✅ | Fewer than 35% of games with a smurf in them are lopsided (today's setup is above 50%). | 0.205 | 0.350 |
+| ✅ | The platform keeps at least 3 more points of honest players to the end of the season than today. | 0.066 | 0.030 |
+| ✅ | Honest players play at least 5% more games than under today's setup. | 0.085 | 0.050 |
+| ✅ | Honest players meet a cheater at least 10% less often than under today's report-driven reviews (mean over seasons). | 0.242 | 0.100 |
+| ❌ | Retraining on drift and on schedule cuts cheated games against a frozen model (interval above zero). | -0.238 | 0.000 |
+| ✅ | Holding suspects in a shadow pool until review cuts cheated games against review-only (interval above zero). | 0.264 | 0.000 |
+| ✅ | Point-in-time training features cut cheated games against leaky features (interval above zero). | 0.205 | 0.000 |
+| ✅ | Leaky features report a higher AUC offline than the model achieves online. | 0.046 | 0.000 |
+| ✅ | Under 10 honest players per 10,000 are wrongly banned. | 7.036 | 10.000 |
+| ✅ | After the patch, the serving model still ranks abusers above honest players with AUC of at least 0.90. | 0.977 | 0.900 |
 
 ### Development vs held-out
 
-_Held-out not run yet._
+| Design | Fair games, dev | Fair games, held-out | Vs a cheater, dev | Vs a cheater, held-out | Kept, dev | Kept, held-out |
+|---|---:|---:|---:|---:|---:|---:|
+| Today's setup | 39.5% | 39.7% | 11.4% | 10.4% | 48.9% | 51.3% |
+| Ratings + rules | 61.0% | 58.7% | 8.0% | 13.3% | 59.2% | 53.6% |
+| **Platform** | 62.0% | 61.6% | 8.4% | 7.8% | 59.0% | 60.8% |
+| Platform, model never retrained | 59.3% | 60.8% | 11.7% | 10.1% | 54.1% | 58.4% |
+| Platform, no shadow pool | 60.0% | 59.5% | 13.0% | 12.3% | 53.0% | 54.2% |
+| Platform, leaky training features | 58.5% | 59.0% | 14.2% | 11.9% | 52.2% | 55.2% |
+| Platform integrity, rep matchmaking | 39.9% | 40.1% | 10.9% | 8.6% | 48.0% | 51.6% |
 
 The development seasons include:
 - day 28: shooting patch: everyone's perfect-release rate rises by 12 points

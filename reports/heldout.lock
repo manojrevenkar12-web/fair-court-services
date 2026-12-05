@@ -1,0 +1,22 @@
+{
+ "locked_at": "2026-12-05T20:51:26+00:00",
+ "report": "c521e2849ebbdc2d568f4e88f5966c7a35f9d978dd22174972643ea16662be08",
+ "decision_files": {
+  "configs/world.yml": "1d7d5774ed146c153907d02886eca8cc38ad761cc994af2a2ac92d694857de76",
+  "configs/lab.yml": "25bd84b64831be706124ffedf54afa2dfde71abc26306f8b9daa1233f929a6f5",
+  "configs/evals.yml": "5d3bc22abf8d400c550bccf6e6cf3efa88a09e09f57c04ebdca49645331733f6",
+  "src/fcs/__init__.py": "4ce8fe96f2e2d95a79c8e5e2b3aaffba987beba7bf9b1aed84ca8b2523c19ac7",
+  "src/fcs/config.py": "a5badce1df8fa3628f2f8c3c242ad7bb24040528b8c8438a3716b8ce53918f36",
+  "src/fcs/features/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/fcs/features/store.py": "669757ff77009080284e6f9502e1757d54ed78c802945c5744331fc9ab5bf10d",
+  "src/fcs/integrity/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/fcs/integrity/model.py": "6deb3f6b0c346c70505540071709c8717dd6e12cd3f8a9139befe9ded275ed90",
+  "src/fcs/lab/study.py": "f93eb3142d23f4699670842d6bc99a845e61f8d30d318ea818d24b0c3c04a8b7",
+  "src/fcs/mm/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/fcs/mm/matchmaking.py": "f6d88bc714ff1b148ad95e849852a5784abf52c0d9b471b978a68b0d00421ad5",
+  "src/fcs/paths.py": "28746802f329844586369508aeafa308e2b2f2143973b0329cf56e444569acb1",
+  "src/fcs/world/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/fcs/world/population.py": "7f62f69f3e43508b24d0ba61b8e396dc464e080a2544f80c74fa2613a83446be",
+  "src/fcs/world/sim.py": "b530ebec0429d1c4bb7f2ac6e41a05c8d3df412d94b00436611d42896ba5ddc8"
+ }
+}
